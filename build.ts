@@ -261,6 +261,7 @@ const files = {
   LEADERBOARD_HTML: await Bun.file("/workspace/synlig-site/leaderboard.html").text(),
   LEADERBOARD_JSON: await Bun.file("/workspace/synlig-site/leaderboard.json").text(),
   AEO_BYRA_RAADATA_JSON: await Bun.file("/workspace/synlig-site/data/aeo-byra-norge-raadata-2026-10.json").text(),
+  AEO_BYRA_RAADATA_2026_11_JSON: await Bun.file("/workspace/synlig-site/data/aeo-byra-norge-raadata-2026-11.json").text(),
   AI_BAROMETER_SOLCELLER_JSON: await Bun.file("/workspace/synlig-site/data/ai-barometer-solceller-batteri-2026-10.json").text(),
   AI_BAROMETER_OLJE_JSON: await Bun.file("/workspace/synlig-site/data/ai-barometer-olje-gass-stavanger-2026-11.json").text(),
   EPOST_DMARC_SMB_JSON: await Bun.file("/workspace/synlig-site/data/epost-dmarc-smb-2026-11.json").text(),
@@ -2256,6 +2257,7 @@ const LEADERBOARD_HTML = \`${escape(files.LEADERBOARD_HTML)}\`;
 
 const LEADERBOARD_JSON = \`${escape(files.LEADERBOARD_JSON)}\`;
 const AEO_BYRA_RAADATA_JSON = \`${escape(files.AEO_BYRA_RAADATA_JSON)}\`;
+const AEO_BYRA_RAADATA_2026_11_JSON = \`${escape(files.AEO_BYRA_RAADATA_2026_11_JSON)}\`;
 const AI_BAROMETER_SOLCELLER_JSON = \`${escape(files.AI_BAROMETER_SOLCELLER_JSON)}\`;
 const AI_BAROMETER_OLJE_JSON = \`${escape(files.AI_BAROMETER_OLJE_JSON)}\`;
 const EPOST_DMARC_SMB_JSON = \`${escape(files.EPOST_DMARC_SMB_JSON)}\`;
@@ -2398,6 +2400,7 @@ ${verticalRoutes}
   "/leaderboard.html": { body: LEADERBOARD_HTML, contentType: "text/html; charset=utf-8" },
   "/leaderboard.json": { body: LEADERBOARD_JSON, contentType: "application/json; charset=utf-8" },
   "/data/aeo-byra-norge-raadata-2026-10.json": { body: AEO_BYRA_RAADATA_JSON, contentType: "application/json; charset=utf-8" },
+  "/data/aeo-byra-norge-raadata-2026-11.json": { body: AEO_BYRA_RAADATA_2026_11_JSON, contentType: "application/json; charset=utf-8" },
   "/data/ai-barometer-solceller-batteri-2026-10.json": { body: AI_BAROMETER_SOLCELLER_JSON, contentType: "application/json; charset=utf-8" },
   "/data/ai-barometer-olje-gass-stavanger-2026-11.json": { body: AI_BAROMETER_OLJE_JSON, contentType: "application/json; charset=utf-8" },
   "/data/epost-dmarc-smb-2026-11.json": { body: EPOST_DMARC_SMB_JSON, contentType: "application/json; charset=utf-8" },

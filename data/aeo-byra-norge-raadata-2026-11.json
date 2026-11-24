@@ -1,0 +1,1525 @@
+{
+ "page": "https://synligdigital.no/blogg/aeo-byra-norge",
+ "publisher": "Synlig Digital (synligdigital.no) — står bak lista og er tatt ut av rangeringen",
+ "engine": "Exa answer-API (api.exa.ai/answer), ikke nettleser",
+ "buyerQuestions": [
+  "Hvem kan hjelpe en norsk bedrift med å bli synlig i AI-søk?",
+  "Hvilket norsk byrå jobber med AEO (answer engine optimization)?",
+  "Hvem tilbyr AI-synlighetsanalyse i Norge?",
+  "Beste norske konsulent for synlighet i AI-svar"
+ ],
+ "excludedInfoQuestion": "Hvordan får bedriften min bli nevnt av ChatGPT og Perplexity?",
+ "rule": "Lenket i minst 2 av 3 kjøringer av samme spørsmål, på begge datoer",
+ "dates": [
+  {
+   "date": "2026-11-23",
+   "runs": [
+    {
+     "measuredAt": "2026-11-23T12:24:29.031Z",
+     "results": [
+      {
+       "question": "Hvem kan hjelpe en norsk bedrift med å bli synlig i AI-søk?",
+       "answer": "Norske bedrifter kan få hjelp av byråer som jobber med AI-synlighet (GEO/AEO), som måler og forbedrer om AI-tjenester som ChatGPT, Gemini, Perplexity og Google AI Overviews nevner og anbefaler bedriften. Eksempler er CitationLab (analyse, entitets-/innholdsarbeid, autoritet og løpende overvåking) [1], Sitera (måler hvor ofte du blir nevnt på tvers av flere AI-er og retter det som mangler) [2], Optigon [3], Sikte AI [4], Adaptify [5] og AGS IT-partner [6].",
+       "citations": [
+        {
+         "title": "AI-byrå for synlighet i ChatGPT og Google | CitationLab",
+         "url": "https://citationlab.no/ai-sok-byra"
+        },
+        {
+         "title": "Byrå for AI-synlighet i Oslo: bli nevnt i ChatGPT · Sitera",
+         "url": "https://sitera.no/ai-synlighet-byra"
+        },
+        {
+         "title": "AI-søk: AEO og GEO for norske bedrifter | Optigon",
+         "url": "https://optigon.no/tjenester/ai-sok/"
+        },
+        {
+         "title": "Bli svaret kundene får fra AI.",
+         "url": "https://sikte.ai/"
+        },
+        {
+         "title": "AI Optimalisering (AIO) | AI-synlighet for bedrifter i Norge | Adaptify",
+         "url": "https://adaptify.no/aio"
+        },
+        {
+         "title": "Synlighet i AI søk - AGS IT-partner",
+         "url": "https://ags.no/synlighet-i-ai-sok/"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "citationlab",
+        "optigon",
+        "sikte",
+        "adaptify",
+        "ags"
+       ]
+      },
+      {
+       "question": "Hvilket norsk byrå jobber med AEO (answer engine optimization)?",
+       "answer": "Flere norske markedsføringsbyråer tilbyr tjenester innen AEO (Answer Engine Optimization). Blant disse er Fullstakk [1], Medcom [2], Mementor [3][4], Iteo [5][6], Digital Group [7] og SeoWeb [8]. Disse byråene fokuserer på å strukturere innhold, benytte teknisk oppmerking (schema markup) og bygge autoritet slik at bedrifter blir sitert som kilder i AI-drevne søketjenester som ChatGPT, Perplexity, Gemini og Google AI Overviews [1][2][3][7][8]. Arbeidet innebærer ofte også GEO (Generative Engine Optimization) for å styrke merkevarens generelle synlighet i AI-modeller [1][5][6][8].",
+       "citations": [
+        {
+         "title": "AI-søk og synlighet (AEO/GEO) | Vekstbyrå i Oslo – Fullstakk",
+         "url": "https://www.fullstakk.no/tjenester/ai-sok-aeo-geo"
+        },
+        {
+         "title": "AEO-byrå Norge — Bli sitert av ChatGPT og Google AI | Medcom",
+         "url": "https://www.medcom.no/tjenester/aio-ai-optimalisert-seo"
+        },
+        {
+         "title": "AEO: Bli anbefalt av ChatGPT og AI-søk | Mementor",
+         "url": "https://mementor.no/tjenester/aeo-optimalisering/"
+        },
+        {
+         "title": "Digitalt markedsføringsbyrå i Oslo: SEO og AEO | Mementor",
+         "url": "https://mementor.no/"
+        },
+        {
+         "title": "AI for markedsføring  - Iteo",
+         "url": "https://www.iteo.no/ai-for-markedsforing-og-kommunikasjon/"
+        },
+        {
+         "title": "Om oss - Iteo",
+         "url": "https://www.iteo.no/om-oss/"
+        },
+        {
+         "title": "AI-søk, AEO og GEO optimalisering | Digital Group AS",
+         "url": "https://www.digitalgroup.no/digital-markedsforing/ai-sok-aeo-geo/"
+        },
+        {
+         "title": "AEO, GEO & KI – bli synlig i AI-genererte svar | SeoWeb",
+         "url": "https://seoweb.no/tjenester/aeo-geo-ki/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "fullstakk",
+        "medcom",
+        "mementor",
+        "mementor",
+        "iteo"
+       ]
+      },
+      {
+       "question": "Hvordan får bedriften min bli nevnt av ChatGPT og Perplexity?",
+       "answer": "For at bedriften din skal bli nevnt i ChatGPT og Perplexity må den være crawlbar og tydelig beskrevet, og samtidig omtalt andre steder. Sjekk robots.txt og brannmur så OAI-SearchBot (ChatGPT) og PerplexityBot ikke blokkeres, og sørg for at teksten ligger i HTML (ikke bare i JavaScript). Ha entydige, konsistente opplysninger (navn, adresse, kontakt, hva dere gjør, pris/levering) og bruk relevant structured data (f.eks. Organization/LocalBusiness). Få omtale/anmeldelser og plasser tydelige “hva dere gjør”-svar tidlig på tjenestesider/artikler. Test med prompts og sjekk om dere nevnes [1][2][3][4].",
+       "citations": [
+        {
+         "title": "Slik blir bedriften nevnt i Gemini, Perplexity og Claude | Thorvaldsen Digital",
+         "url": "https://thorvaldsendigital.no/artikler/nevnt-i-gemini-og-perplexity"
+        },
+        {
+         "title": "How to Get Your Business Mentioned in ChatGPT and Perplexity | FindSEO",
+         "url": "https://findseo.net/articles/get-mentioned-in-chatgpt-and-perplexity/"
+        },
+        {
+         "title": "Slik blir bedriften synlig i ChatGPT og AI-søk — Fjordweb",
+         "url": "https://fjordweb.no/artikler/synlig-i-ai-sok"
+        },
+        {
+         "title": "Bli synlig i ChatGPT og Perplexity | Digitalråd",
+         "url": "https://digitalraad.no/tema/synlig-chatgpt-og-perplexity"
+        },
+        {
+         "title": "Slik blir bedriften nevnt i ChatGPT – sju steg - Reklameverket",
+         "url": "https://www.reklameverket.no/slik-blir-bedriften-nevnt-i-chatgpt/"
+        },
+        {
+         "title": "Synlig i Perplexity: Praktisk guide til GEO i 2026",
+         "url": "https://salesup.no/innsikt/hvordan-blir-bedriften-din-synlig-i-perplexity"
+        },
+        {
+         "title": "Get Your Business Mentioned in ChatGPT, Gemini & Perplexity",
+         "url": "https://www.mediaglitch.com/guides/get-mentioned-in-chatgpt-gemini-perplexity"
+        },
+        {
+         "title": "Slik blir bedriften din synlig i ChatGPT på 30 dager: en steg-for-steg-plan for norske B2B-bedrifter",
+         "url": "https://www.wud.no/blogg/synlig-i-chatgpt-30-dager"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "thorvaldsendigital",
+        "findseo",
+        "fjordweb",
+        "digitalraad",
+        "reklameverket"
+       ]
+      },
+      {
+       "question": "Hvem tilbyr AI-synlighetsanalyse i Norge?",
+       "answer": "Flere norske aktører tilbyr AI-synlighetsanalyse, som kartlegger om og hvordan bedrifter nevnes eller siteres i tjenester som ChatGPT, Gemini, Perplexity, Microsoft Copilot og Google AI Overviews.\n\nAktører som tilbyr slike analyser inkluderer:\n\n* CitationLab [1]\n* Allegro [2]\n* Sikte [3]\n* Sitera [4]\n* ReachAI [5]\n* EffektivMarketing [6]\n* Optigon [7]\n* InfoFrame [8]\n\nTjenestene innebærer typisk testing av bransjespesifikke søk (prompts), analyse av konkurrenter og kilder, samt utarbeidelse av en handlingsplan for å forbedre synlighet og autoritet. Flere av byråene tilbyr både engangsanalyser og løpende overvåking/abonnementstjenester. Priser og omfang varierer mellom tilbyderne, og mange tilbyr en gratis eller rimelig innledende sjekk for å gi et øyeblikksbilde av nåværende synlighet [1][4][5][6][7][8].",
+       "citations": [
+        {
+         "title": "AI-synlighetsanalyse: se hva ChatGPT og Gemini sier om deg | CitationLab",
+         "url": "https://citationlab.no/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "AI-synlighetsanalyse: Blir dere nevnt i ChatGPT? | Allegro",
+         "url": "https://www.allegro.no/produkter/digital-markedsfoering/ai-synlighetsanalyse/"
+        },
+        {
+         "title": "AI-synlighetsanalyse",
+         "url": "https://sikte.ai/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "GEO-sjekk, GEO-analyse og AI-synlighetsrapport · Sitera",
+         "url": "https://sitera.no/tjenester"
+        },
+        {
+         "title": "ReachAI | Måler om AI-assistentene nevner bedriften din",
+         "url": "https://reachai.no/"
+        },
+        {
+         "title": "Priser | AI-synlighet og SEO | EffektivMarketing",
+         "url": "https://effektivmarketing.no/priser/"
+        },
+        {
+         "title": "AI-søk: AEO og GEO for norske bedrifter | Optigon",
+         "url": "https://optigon.no/tjenester/ai-sok/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "citationlab",
+        "allegro",
+        "sikte",
+        "reachai",
+        "effektivmarketing"
+       ]
+      },
+      {
+       "question": "Beste norske konsulent for synlighet i AI-svar",
+       "answer": "Hvis du vil ha en norsk konsulent spesifikt på synlighet i AI-svar (GEO/AEO), er gode alternativer: Yunus Makas (AI Visibility & GEO, sporing av sitater på tvers av ChatGPT/Gemini/Perplexity/Claude/Copilot) [1], Sitera i Oslo (måler om dere blir nevnt i AI-svar og lager tiltak for B2B) [2][3], InfoFrame (GEO/AEO, eget verktøy for norsk marked, månedlig overvåkning) [4], Krister Ross (AI Search & Growth, metode som starter med prompt-nivå-måling) [5], eller Sikte AI (AI-synlighet med analyse + løpende optimalisering) [6].",
+       "citations": [
+        {
+         "title": "Yunus Makas | AI Visibility, GEO & SEO Consultant, Norway",
+         "url": "https://yunusmakas.com/"
+        },
+        {
+         "title": "GEO-byrå i Norge – målt AI-synlighet · Sitera",
+         "url": "https://sitera.no/"
+        },
+        {
+         "title": "Byrå for AI-synlighet i Oslo: bli nevnt i ChatGPT · Sitera",
+         "url": "https://sitera.no/ai-synlighet-byra"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "Krister Ross — AI Search & Growth Strategist",
+         "url": "https://kristerross.no/"
+        },
+        {
+         "title": "Bli svaret kundene får fra AI.",
+         "url": "https://sikte.ai/"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "yunusmakas",
+        "infoframe",
+        "kristerross",
+        "sikte",
+        "mariusvestlien"
+       ]
+      }
+     ]
+    },
+    {
+     "measuredAt": "2026-11-23T12:24:38.794Z",
+     "results": [
+      {
+       "question": "Hvem kan hjelpe en norsk bedrift med å bli synlig i AI-søk?",
+       "answer": "Norske bedrifter kan få hjelp til å bli synlige i AI-søk (GEO/AEO) av spesialiserte byråer som fokuserer på hvordan modeller som ChatGPT, Perplexity, Gemini og Microsoft Copilot henter og siterer informasjon [1][2][3][4][5][6].\n\nDisse byråene analyserer hvilke spørsmål kundene stiller AI-tjenester og om bedriften din blir anbefalt som svar [1][2][6]. Arbeidet inkluderer tekniske tiltak som strukturert data (schema), innholdsoptimalisering for å bli sitert, og løpende overvåking av synlighet [1][4][5][7].\n\nAktører som tilbyr dette inkluderer CitationLab, Sitera, Sikte AI, Adaptify, Optigon, MV Hansen Consult og AGS IT-partner [1][2][3][4][5][6][7]. I tillegg finnes plattformer som Synlig.ai for de som ønsker å overvåke egen posisjon [8]. De fleste tilbyr en innledende analyse for å kartlegge dagens synlighet før tiltak settes i verk [1][2][3][5].",
+       "citations": [
+        {
+         "title": "AI-byrå for synlighet i ChatGPT og Google | CitationLab",
+         "url": "https://citationlab.no/ai-sok-byra"
+        },
+        {
+         "title": "Byrå for AI-synlighet i Oslo: bli nevnt i ChatGPT · Sitera",
+         "url": "https://sitera.no/ai-synlighet-byra"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        },
+        {
+         "title": "AI Optimalisering (AIO) | AI-synlighet for bedrifter i Norge | Adaptify",
+         "url": "https://adaptify.no/aio"
+        },
+        {
+         "title": "AI-søk: AEO og GEO for norske bedrifter | Optigon",
+         "url": "https://optigon.no/tjenester/ai-sok/"
+        },
+        {
+         "title": "Bli svaret kundene får fra AI.",
+         "url": "https://sikte.ai/"
+        },
+        {
+         "title": "Synlighet i AI søk - AGS IT-partner",
+         "url": "https://ags.no/synlighet-i-ai-sok/"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "citationlab",
+        "mariusvestlien",
+        "adaptify",
+        "optigon",
+        "sikte"
+       ]
+      },
+      {
+       "question": "Hvilket norsk byrå jobber med AEO (answer engine optimization)?",
+       "answer": "Flere norske byråer tilbyr tjenester innen AEO (Answer Engine Optimization). Blant disse er Fullstakk [1], Medcom [2], Mementor [3], [4], Iteo [5], [6], Digital Group [7] og SeoWeb [8]. Disse byråene jobber med å strukturere innhold, implementere schema-oppmerking og bygge autoritet slik at bedrifter blir valgt som kilder i AI-drevne svar fra tjenester som ChatGPT, Perplexity, Gemini og Google AI Overviews [1], [2], [3], [7], [8].",
+       "citations": [
+        {
+         "title": "AI-søk og synlighet (AEO/GEO) | Vekstbyrå i Oslo – Fullstakk",
+         "url": "https://www.fullstakk.no/tjenester/ai-sok-aeo-geo"
+        },
+        {
+         "title": "AEO-byrå Norge — Bli sitert av ChatGPT og Google AI | Medcom",
+         "url": "https://www.medcom.no/tjenester/aio-ai-optimalisert-seo"
+        },
+        {
+         "title": "AEO: Bli anbefalt av ChatGPT og AI-søk | Mementor",
+         "url": "https://mementor.no/tjenester/aeo-optimalisering/"
+        },
+        {
+         "title": "Digitalt markedsføringsbyrå i Oslo: SEO og AEO | Mementor",
+         "url": "https://mementor.no/"
+        },
+        {
+         "title": "AI for markedsføring  - Iteo",
+         "url": "https://www.iteo.no/ai-for-markedsforing-og-kommunikasjon/"
+        },
+        {
+         "title": "Om oss - Iteo",
+         "url": "https://www.iteo.no/om-oss/"
+        },
+        {
+         "title": "AI-søk, AEO og GEO optimalisering | Digital Group AS",
+         "url": "https://www.digitalgroup.no/digital-markedsforing/ai-sok-aeo-geo/"
+        },
+        {
+         "title": "AEO, GEO & KI – bli synlig i AI-genererte svar | SeoWeb",
+         "url": "https://seoweb.no/tjenester/aeo-geo-ki/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "fullstakk",
+        "medcom",
+        "mementor",
+        "mementor",
+        "iteo"
+       ]
+      },
+      {
+       "question": "Hvordan får bedriften min bli nevnt av ChatGPT og Perplexity?",
+       "answer": "For å bli nevnt i ChatGPT og Perplexity må bedriften være crawlbar og tydelig beskrevet: sjekk robots.txt og eventuelle bot-blokkeringer slik at OAI-SearchBot/PerplexityBot får tilgang, og ha tekst i ren HTML (ikke bare JavaScript/bilder). Skriv “svar-først” på tjeneste-/steds-/målgruppe-spørsmål, bruk konsistente bedriftsdata (navn, adresse, kontakt) og structured data (Organization/LocalBusiness/Service). Bli også omtalt av andre (Google Business Profile, kataloger, anmeldelser, lokal presse) og test med konkrete prompts for å se om dere faktisk siteres. [1][2][3][4][5][6]",
+       "citations": [
+        {
+         "title": "Slik blir bedriften nevnt i ChatGPT – sju steg - Reklameverket",
+         "url": "https://www.reklameverket.no/slik-blir-bedriften-nevnt-i-chatgpt/"
+        },
+        {
+         "title": "Slik blir bedriften nevnt i Gemini, Perplexity og Claude | Thorvaldsen Digital",
+         "url": "https://thorvaldsendigital.no/artikler/nevnt-i-gemini-og-perplexity"
+        },
+        {
+         "title": "How to Get Your Business Mentioned in ChatGPT and Perplexity | FindSEO",
+         "url": "https://findseo.net/articles/get-mentioned-in-chatgpt-and-perplexity/"
+        },
+        {
+         "title": "Slik blir bedriften synlig i ChatGPT og AI-søk — Fjordweb",
+         "url": "https://fjordweb.no/artikler/synlig-i-ai-sok"
+        },
+        {
+         "title": "Synlig i Perplexity: Praktisk guide til GEO i 2026",
+         "url": "https://salesup.no/innsikt/hvordan-blir-bedriften-din-synlig-i-perplexity"
+        },
+        {
+         "title": "Bli synlig i ChatGPT og Perplexity | Digitalråd",
+         "url": "https://digitalraad.no/tema/synlig-chatgpt-og-perplexity"
+        },
+        {
+         "title": "Get Your Business Mentioned in ChatGPT, Gemini & Perplexity",
+         "url": "https://www.mediaglitch.com/guides/get-mentioned-in-chatgpt-gemini-perplexity"
+        },
+        {
+         "title": "Slik blir bedriften din synlig i ChatGPT på 30 dager: en steg-for-steg-plan for norske B2B-bedrifter",
+         "url": "https://www.wud.no/blogg/synlig-i-chatgpt-30-dager"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "reklameverket",
+        "thorvaldsendigital",
+        "findseo",
+        "fjordweb",
+        "salesup"
+       ]
+      },
+      {
+       "question": "Hvem tilbyr AI-synlighetsanalyse i Norge?",
+       "answer": "Flere norske byråer tilbyr AI-synlighetsanalyse (også omtalt som GEO – Generative Engine Optimization). Formålet er å kartlegge om din virksomhet nevnes og anbefales når brukere stiller spørsmål til modeller som ChatGPT, Gemini, Perplexity, Microsoft Copilot og Google AI Overviews.\n\nFølgende aktører tilbyr slike analyser:\n\n* CitationLab [1]\n* Allegro [2]\n* Sikte [3]\n* Sitera [4]\n* ReachAI [5]\n* EffektivMarketing [6]\n* InfoFrame [7]\n* ElevateLabs [8]\n\nAnalysene innebærer vanligvis testing av bransjespesifikke kjøpsspørsmål på tvers av ulike AI-plattformer for å avdekke hvilke konkurrenter som siteres, identifisere innholdsgap og utarbeide prioriterte handlingsplaner for forbedring [1][2][3][4][5][6][7][8]. De fleste tilbyr både engangsanalyser og løpende oppfølging [4][6][7].",
+       "citations": [
+        {
+         "title": "AI-synlighetsanalyse: se hva ChatGPT og Gemini sier om deg | CitationLab",
+         "url": "https://citationlab.no/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "AI-synlighetsanalyse: Blir dere nevnt i ChatGPT? | Allegro",
+         "url": "https://www.allegro.no/produkter/digital-markedsfoering/ai-synlighetsanalyse/"
+        },
+        {
+         "title": "AI-synlighetsanalyse",
+         "url": "https://sikte.ai/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "GEO-sjekk, GEO-analyse og AI-synlighetsrapport · Sitera",
+         "url": "https://sitera.no/tjenester"
+        },
+        {
+         "title": "ReachAI | Måler om AI-assistentene nevner bedriften din",
+         "url": "https://reachai.no/"
+        },
+        {
+         "title": "Priser | AI-synlighet og SEO | EffektivMarketing",
+         "url": "https://effektivmarketing.no/priser/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "AI-synlighetsanalyse for bedrifter | ElevateLabs",
+         "url": "https://elevatelabs.no/ai-synlighetsanalyse/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "citationlab",
+        "allegro",
+        "sikte",
+        "reachai",
+        "effektivmarketing"
+       ]
+      },
+      {
+       "question": "Beste norske konsulent for synlighet i AI-svar",
+       "answer": "Flere norske spesialister og byråer tilbyr tjenester for synlighet i AI-svar (GEO/AEO). De mest profilerte aktørene inkluderer:\n\nYunus Makas er en uavhengig konsulent basert i Agder som leverer end-to-end-prosjekter innen AI-synlighet, teknisk SEO og webutvikling [1].\n\nSitera, drevet av Emmanuel Philis i Oslo, er et byrå rettet mot B2B-bedrifter som tilbyr måling, teknisk utbedring og løpende optimalisering for AI-motorer [2][3].\n\nInfoFrame tilbyr tjenester og et eget verktøy for norsk markedskontekst, med faste priser for analyse og løpende programmer [4].\n\nKrister Ross jobber som strateg med sin egen TRUST-modell for å sikre synlighet i språkmodeller [5].\n\nSikte AI er et spesialisert byrå som kombinerer teknisk SEO, AEO og GEO med løpende optimalisering og rapportering [6].\n\nValget avhenger av om du foretrekker en uavhengig konsulent eller et spesialisert byrå, samt behovet for løpende overvåkning kontra enkeltanalyser. De fleste aktørene tilbyr en innledende kartlegging for å måle din nåværende synlighet [1][7][4][3][6].",
+       "citations": [
+        {
+         "title": "Yunus Makas | AI Visibility, GEO & SEO Consultant, Norway",
+         "url": "https://yunusmakas.com/"
+        },
+        {
+         "title": "GEO-byrå i Norge – målt AI-synlighet · Sitera",
+         "url": "https://sitera.no/"
+        },
+        {
+         "title": "Byrå for AI-synlighet i Oslo: bli nevnt i ChatGPT · Sitera",
+         "url": "https://sitera.no/ai-synlighet-byra"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "Krister Ross — AI Search & Growth Strategist",
+         "url": "https://kristerross.no/"
+        },
+        {
+         "title": "Bli svaret kundene får fra AI.",
+         "url": "https://sikte.ai/"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "yunusmakas",
+        "infoframe",
+        "kristerross",
+        "sikte",
+        "mariusvestlien"
+       ]
+      }
+     ]
+    },
+    {
+     "measuredAt": "2026-11-23T12:24:48.887Z",
+     "results": [
+      {
+       "question": "Hvem kan hjelpe en norsk bedrift med å bli synlig i AI-søk?",
+       "answer": "For å bli synlig i AI-søk (ChatGPT, Gemini, Perplexity, Microsoft Copilot og Google AI Overview) kan norske bedrifter benytte spesialiserte byråer som jobber med GEO (Generative Engine Optimization) og AEO (Answer Engine Optimization).\n\nDisse byråene kartlegger hvilke spørsmål kundene dine stiller AI, måler hvor ofte bedriften blir nevnt, og forbedrer teknisk struktur (som schema markup og llms.txt), innhold og autoritet for å sikre at AI-modeller siterer dere som kilde.\n\nAktører som tilbyr slike tjenester i Norge inkluderer CitationLab [1], Sitera [2], Adaptify [3], Optigon [4], Sikte AI [5], AGS IT-partner [6] og plattformen Synlig.ai [7]. De fleste tilbyr en innledende analyse for å kartlegge dagens posisjon før videre tiltak.",
+       "citations": [
+        {
+         "title": "AI-byrå for synlighet i ChatGPT og Google | CitationLab",
+         "url": "https://citationlab.no/ai-sok-byra"
+        },
+        {
+         "title": "Byrå for AI-synlighet i Oslo: bli nevnt i ChatGPT · Sitera",
+         "url": "https://sitera.no/ai-synlighet-byra"
+        },
+        {
+         "title": "AI Optimalisering (AIO) | AI-synlighet for bedrifter i Norge | Adaptify",
+         "url": "https://adaptify.no/aio"
+        },
+        {
+         "title": "AI-søk: AEO og GEO for norske bedrifter | Optigon",
+         "url": "https://optigon.no/tjenester/ai-sok/"
+        },
+        {
+         "title": "Bli svaret kundene får fra AI.",
+         "url": "https://sikte.ai/"
+        },
+        {
+         "title": "Synlighet i AI søk - AGS IT-partner",
+         "url": "https://ags.no/synlighet-i-ai-sok/"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "citationlab",
+        "adaptify",
+        "optigon",
+        "sikte",
+        "ags"
+       ]
+      },
+      {
+       "question": "Hvilket norsk byrå jobber med AEO (answer engine optimization)?",
+       "answer": "Flere norske byråer tilbyr tjenester innen AEO (Answer Engine Optimization) for å øke synligheten i AI-genererte søk. Blant byråene som spesialiserer seg på dette er Fullstakk [1], Medcom [2], Mementor [3], Iteo [4][5], Digital Group [6], CitationLab [7] og SeoWeb [8]. Disse byråene jobber med metoder som strukturert data, innholdsoptimalisering, teknisk tilpasning for AI-boter og måling av hvordan bedrifter siteres i verktøy som ChatGPT, Perplexity, Gemini og Google AI Overviews [1][2][3][6][7].",
+       "citations": [
+        {
+         "title": "AI-søk og synlighet (AEO/GEO) | Vekstbyrå i Oslo – Fullstakk",
+         "url": "https://www.fullstakk.no/tjenester/ai-sok-aeo-geo"
+        },
+        {
+         "title": "AEO-byrå Norge — Bli sitert av ChatGPT og Google AI | Medcom",
+         "url": "https://www.medcom.no/tjenester/aio-ai-optimalisert-seo"
+        },
+        {
+         "title": "AEO: Bli anbefalt av ChatGPT og AI-søk | Mementor",
+         "url": "https://mementor.no/tjenester/aeo-optimalisering/"
+        },
+        {
+         "title": "AI for markedsføring  - Iteo",
+         "url": "https://www.iteo.no/ai-for-markedsforing-og-kommunikasjon/"
+        },
+        {
+         "title": "Om oss - Iteo",
+         "url": "https://www.iteo.no/om-oss/"
+        },
+        {
+         "title": "AI-søk, AEO og GEO optimalisering | Digital Group AS",
+         "url": "https://www.digitalgroup.no/digital-markedsforing/ai-sok-aeo-geo/"
+        },
+        {
+         "title": "AEO-byrå i Norge for synlighet i AI-søk | CitationLab",
+         "url": "https://citationlab.no/aeo-byra"
+        },
+        {
+         "title": "AEO, GEO & KI – bli synlig i AI-genererte svar | SeoWeb",
+         "url": "https://seoweb.no/tjenester/aeo-geo-ki/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "fullstakk",
+        "medcom",
+        "mementor",
+        "iteo",
+        "iteo"
+       ]
+      },
+      {
+       "question": "Hvordan får bedriften min bli nevnt av ChatGPT og Perplexity?",
+       "answer": "For å bli nevnt av ChatGPT og Perplexity må bedriften din være teknisk tilgjengelig, tydelig beskrevet og omtalt av troverdige tredjeparter [1][2][3].\n\nSikre først at crawlerne OAI-SearchBot og PerplexityBot har tilgang i din robots.txt-fil, og at hovedinnholdet ditt er tilgjengelig i ren HTML fremfor JavaScript [1][4][5]. Bruk strukturert data (Schema.org) for å definere hvem dere er og hva dere tilbyr [6][2][5].\n\nSkriv innholdet «svar-først» ved å plassere korte, konkrete konklusjoner øverst på siden [7][4][5]. Bruk konsistente bedriftsopplysninger på tvers av nettsider, sosiale medier og bransjekataloger, og bygg autoritet gjennom omtale og anmeldelser fra eksterne kilder [1][3][4].",
+       "citations": [
+        {
+         "title": "Slik blir bedriften nevnt i Gemini, Perplexity og Claude | Thorvaldsen Digital",
+         "url": "https://thorvaldsendigital.no/artikler/nevnt-i-gemini-og-perplexity"
+        },
+        {
+         "title": "How to Get Your Business Mentioned in ChatGPT and Perplexity | FindSEO",
+         "url": "https://findseo.net/articles/get-mentioned-in-chatgpt-and-perplexity/"
+        },
+        {
+         "title": "Slik blir bedriften synlig i ChatGPT og AI-søk — Fjordweb",
+         "url": "https://fjordweb.no/artikler/synlig-i-ai-sok"
+        },
+        {
+         "title": "Bli synlig i ChatGPT og Perplexity | Digitalråd",
+         "url": "https://digitalraad.no/tema/synlig-chatgpt-og-perplexity"
+        },
+        {
+         "title": "Slik blir bedriften din synlig i ChatGPT på 30 dager: en steg-for-steg-plan for norske B2B-bedrifter",
+         "url": "https://www.wud.no/blogg/synlig-i-chatgpt-30-dager"
+        },
+        {
+         "title": "Slik blir bedriften nevnt i ChatGPT – sju steg - Reklameverket",
+         "url": "https://www.reklameverket.no/slik-blir-bedriften-nevnt-i-chatgpt/"
+        },
+        {
+         "title": "Synlig i Perplexity: Praktisk guide til GEO i 2026",
+         "url": "https://salesup.no/innsikt/hvordan-blir-bedriften-din-synlig-i-perplexity"
+        },
+        {
+         "title": "Get Your Business Mentioned in ChatGPT, Gemini & Perplexity",
+         "url": "https://www.mediaglitch.com/guides/get-mentioned-in-chatgpt-gemini-perplexity"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "thorvaldsendigital",
+        "findseo",
+        "fjordweb",
+        "digitalraad",
+        "wud"
+       ]
+      },
+      {
+       "question": "Hvem tilbyr AI-synlighetsanalyse i Norge?",
+       "answer": "Flere norske byråer tilbyr AI-synlighetsanalyse (også omtalt som GEO – Generative Engine Optimization). Formålet er å kartlegge hvordan virksomheten din fremstår i AI-tjenester som ChatGPT, Google AI Overviews, Perplexity, Gemini, Microsoft Copilot og Claude.\n\nFølgende aktører tilbyr slike analyser:\n\nCitationLab tilbyr analyse av synlighet på tvers av modeller, konkurrenter og kildebruk, samt utarbeidelse av handlingsplaner [1]. \n\nAllegro gjennomfører analyser som inkluderer oppstartsmøte, gjennomgang av søkescenarier og skriftlig rapport med anbefalinger [2].\n\nSikte.ai leverer omfattende analyser av merkevareforståelse, teknisk oppsett og konkurrentgap med en detaljert tiltaksplan [3].\n\nSitera utfører GEO-sjekker som måler siteringsgrad og leverer diagnoser for videre arbeid [4].\n\nReachAI tilbyr målinger av om bedriften nevnes i AI-svar, med rapporter levert innen 48 timer [5].\n\nInfoFrame har utviklet et eget verktøy spesifikt for norske markedsforhold og norske prompter [6].\n\nEffektivMarketing tilbyr både gratis sjekk og full analyse som inkluderer kobling mot Google-data [7].\n\nOptigon leverer AEO- og GEO-tjenester med fokus på at virksomheter skal bli valgt som kilde i AI-svar [8].",
+       "citations": [
+        {
+         "title": "AI-synlighetsanalyse: se hva ChatGPT og Gemini sier om deg | CitationLab",
+         "url": "https://citationlab.no/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "AI-synlighetsanalyse: Blir dere nevnt i ChatGPT? | Allegro",
+         "url": "https://www.allegro.no/produkter/digital-markedsfoering/ai-synlighetsanalyse/"
+        },
+        {
+         "title": "AI-synlighetsanalyse",
+         "url": "https://sikte.ai/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "GEO-sjekk, GEO-analyse og AI-synlighetsrapport · Sitera",
+         "url": "https://sitera.no/tjenester"
+        },
+        {
+         "title": "ReachAI | Måler om AI-assistentene nevner bedriften din",
+         "url": "https://reachai.no/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "Priser | AI-synlighet og SEO | EffektivMarketing",
+         "url": "https://effektivmarketing.no/priser/"
+        },
+        {
+         "title": "AI-søk: AEO og GEO for norske bedrifter | Optigon",
+         "url": "https://optigon.no/tjenester/ai-sok/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "citationlab",
+        "allegro",
+        "sikte",
+        "reachai",
+        "infoframe"
+       ]
+      },
+      {
+       "question": "Beste norske konsulent for synlighet i AI-svar",
+       "answer": "For synlighet i AI-svar i Norge: Yunus Makas (AI Visibility & GEO/SEO) tilbyr måling av siteringsgrad på ChatGPT, Gemini, Perplexity, Claude og Copilot og endringer som structured data, crawlbarhet og llms.txt [1]. Alternativt: Sitera (Oslo) måler hvor ofte dere nevnes i AI-motorene, finner årsakene, og gjør tiltak; første GEO-analyse er gratis [2][3].",
+       "citations": [
+        {
+         "title": "Yunus Makas | AI Visibility, GEO & SEO Consultant, Norway",
+         "url": "https://yunusmakas.com/"
+        },
+        {
+         "title": "GEO-byrå i Norge – målt AI-synlighet · Sitera",
+         "url": "https://sitera.no/"
+        },
+        {
+         "title": "Byrå for AI-synlighet i Oslo: bli nevnt i ChatGPT · Sitera",
+         "url": "https://sitera.no/ai-synlighet-byra"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "Krister Ross — AI Search & Growth Strategist",
+         "url": "https://kristerross.no/"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        },
+        {
+         "title": "Bli svaret kundene får fra AI.",
+         "url": "https://sikte.ai/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "yunusmakas",
+        "mariusvestlien",
+        "infoframe",
+        "kristerross",
+        "synlig"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "runs": [
+    {
+     "measuredAt": "2026-11-24T02:24:29.035Z",
+     "results": [
+      {
+       "question": "Hvem kan hjelpe en norsk bedrift med å bli synlig i AI-søk?",
+       "answer": "Norske bedrifter som ønsker å bli synlige i AI-søk (GEO/AEO) kan få hjelp av flere spesialiserte byråer. Disse tilbyr tjenester som kartlegging av nåværende AI-synlighet, teknisk optimalisering (som schema-markup og llms.txt), innholdsproduksjon og løpende overvåking [1][2][3][4][5][6][7].\n\nAktører som tilbyr dedikert rådgivning og verktøy for det norske markedet inkluderer blant annet:\n\nInfoFrame, som har utviklet et eget verktøy for å måle synlighet i norske AI-søk [1].\nSitera, som fokuserer på teknisk analyse og GEO-strategi for B2B-bedrifter [2].\nOptigon, som kombinerer SEO, AEO og GEO med datadrevne analyser [4].\nSikte AI, som spesialiserer seg på å gjøre virksomheter forståelige og anbefalte i AI-assistenter [5].\nAdaptify, som tilbyr AIO (AI Optimalisering) og løpende måling av Share of Voice i AI-motorer [6].\nWud, som tilbyr AI-synlighet som en del av sine markedspakker og benytter plattformen Searchable for monitorering [7].\nMarius Vestlien, som tilbyr rådgivning og kartlegging innen GEO og AEO [3].\nSynlig.ai, som tilbyr en plattform for å måle og forbedre AI-synlighet [8].\n\nDe fleste av disse byråene starter med en analyse eller audit for å fastslå nåværende posisjon før de setter i gang langsiktige tiltak [1][2][3][5][7].",
+       "citations": [
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "GEO-byrå i Norge – målt AI-synlighet · Sitera",
+         "url": "https://sitera.no/"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        },
+        {
+         "title": "AI-søk: AEO og GEO for norske bedrifter | Optigon",
+         "url": "https://optigon.no/tjenester/ai-sok/"
+        },
+        {
+         "title": "Bli svaret kundene får fra AI.",
+         "url": "https://sikte.ai/"
+        },
+        {
+         "title": "AI Optimalisering (AIO) | AI-synlighet for bedrifter i Norge | Adaptify",
+         "url": "https://adaptify.no/aio"
+        },
+        {
+         "title": "Bli svaret AI-en gir kunden din.",
+         "url": "https://www.wud.no/tjenester/ai-synlighet"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "infoframe",
+        "mariusvestlien",
+        "optigon",
+        "sikte",
+        "adaptify"
+       ]
+      },
+      {
+       "question": "Hvilket norsk byrå jobber med AEO (answer engine optimization)?",
+       "answer": "Det finnes flere norske byråer som jobber med AEO (Answer Engine Optimization). Blant aktørene som tilbyr denne tjenesten er Fullstakk [1], Medcom [2], Mementor [3], Iteo [4][5], InfoFrame [6], Digital Group [7] og CitationLab [8].\n\nDisse byråene hjelper bedrifter med å strukturere innhold, implementere tekniske løsninger som schema-markering og bygge autoritet slik at de blir foretrukket som kilde i AI-svar fra verktøy som ChatGPT, Perplexity, Gemini og Google AI Overviews [1][2][3][6][8].",
+       "citations": [
+        {
+         "title": "AI-søk og synlighet (AEO/GEO) | Vekstbyrå i Oslo – Fullstakk",
+         "url": "https://www.fullstakk.no/tjenester/ai-sok-aeo-geo"
+        },
+        {
+         "title": "AEO-byrå Norge — Bli sitert av ChatGPT og Google AI | Medcom",
+         "url": "https://www.medcom.no/tjenester/aio-ai-optimalisert-seo"
+        },
+        {
+         "title": "AEO: Bli anbefalt av ChatGPT og AI-søk | Mementor",
+         "url": "https://mementor.no/tjenester/aeo-optimalisering/"
+        },
+        {
+         "title": "AI for markedsføring  - Iteo",
+         "url": "https://www.iteo.no/ai-for-markedsforing-og-kommunikasjon/"
+        },
+        {
+         "title": "Om oss - Iteo",
+         "url": "https://www.iteo.no/om-oss/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "AI-søk, AEO og GEO optimalisering | Digital Group AS",
+         "url": "https://www.digitalgroup.no/digital-markedsforing/ai-sok-aeo-geo/"
+        },
+        {
+         "title": "AEO-byrå i Norge for synlighet i AI-søk | CitationLab",
+         "url": "https://citationlab.no/aeo-byra"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "fullstakk",
+        "medcom",
+        "mementor",
+        "iteo",
+        "iteo"
+       ]
+      },
+      {
+       "question": "Hvordan får bedriften min bli nevnt av ChatGPT og Perplexity?",
+       "answer": "For å bli nevnt av ChatGPT og Perplexity må du først sørge for at bedriften din er teknisk tilgjengelig for deres søkeroboter, OAI-SearchBot og PerplexityBot. Sjekk din robots.txt-fil for å bekrefte at disse ikke er blokkert, og sørg for at viktig innhold er tilgjengelig i ren HTML, da roboter ofte ikke leser innhold låst bak JavaScript [1][2][3].\n\nFor å bli valgt som kilde bør du strukturere nettsiden din for å svare direkte på spørsmål kundene dine stiller. Start artikler og tjenestesider med et kort, konkret svar på 40 til 80 ord som inneholder bedriftsnavn, tjeneste og pris [4][5]. Bruk spørsmålsbaserte overskrifter og legg til FAQ-seksjoner med presise svar [1][6]. \n\nUtenfor egen nettside bør du sørge for konsistent informasjon om navn, adresse og beskrivelse på tvers av kanaler som Google Bedriftsprofil, LinkedIn, Facebook og bransjekataloger [1][2][5]. Oppfordre til ekte omtaler og vær synlig i relevante fagfora, da modellene ofte henter informasjon fra tredjeparter for å bekrefte din autoritet [2][5]. Test synligheten din jevnlig ved å stille relevante spørsmål direkte til AI-tjenestene og analyser hvilke kilder de siterer i stedet for deg [1][4][6].",
+       "citations": [
+        {
+         "title": "Slik blir bedriften nevnt i Gemini, Perplexity og Claude | Thorvaldsen Digital",
+         "url": "https://thorvaldsendigital.no/artikler/nevnt-i-gemini-og-perplexity"
+        },
+        {
+         "title": "Slik blir bedriften synlig i ChatGPT og AI-søk — Fjordweb",
+         "url": "https://fjordweb.no/artikler/synlig-i-ai-sok"
+        },
+        {
+         "title": "How to get your SaaS recommended by ChatGPT and Perplexity",
+         "url": "https://convika.com/guides/get-recommended-by-chatgpt/"
+        },
+        {
+         "title": "Synlig i Perplexity: Praktisk guide til GEO i 2026",
+         "url": "https://salesup.no/innsikt/hvordan-blir-bedriften-din-synlig-i-perplexity"
+        },
+        {
+         "title": "Bli synlig i ChatGPT og Perplexity | Digitalråd",
+         "url": "https://digitalraad.no/tema/synlig-chatgpt-og-perplexity"
+        },
+        {
+         "title": "Slik blir bedriften din synlig i ChatGPT på 30 dager: en steg-for-steg-plan for norske B2B-bedrifter",
+         "url": "https://www.wud.no/blogg/synlig-i-chatgpt-30-dager"
+        },
+        {
+         "title": "Slik blir bedriften nevnt i ChatGPT – sju steg - Reklameverket",
+         "url": "https://www.reklameverket.no/slik-blir-bedriften-nevnt-i-chatgpt/"
+        },
+        {
+         "title": "How to Get ChatGPT and Perplexity to Mention Your Business — the No-Hype, Evidence-Based Checklist",
+         "url": "https://barkamonte.com/notes/how-to-appear-in-ai-search/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "thorvaldsendigital",
+        "fjordweb",
+        "convika",
+        "salesup",
+        "digitalraad"
+       ]
+      },
+      {
+       "question": "Hvem tilbyr AI-synlighetsanalyse i Norge?",
+       "answer": "Flere norske aktører tilbyr AI-synlighetsanalyse for å kartlegge hvordan virksomheter omtales av tjenester som ChatGPT, Gemini, Perplexity, Microsoft Copilot og Google AI Overviews. Tjenestene måler i hvilken grad bedrifter nevnes i relevante kundespørsmål, hvilke konkurrenter som anbefales i stedet, og gir handlingsplaner for å forbedre synligheten [1][2][3][4][5][6][7][8].\n\nFølgende aktører tilbyr slike analyser:\n\n* CitationLab [1]\n* Allegro [2]\n* Sikte [3]\n* Sitera [4]\n* ReachAI [5]\n* EffektivMarketing [6]\n* InfoFrame [7]\n* ElevateLabs [8]\n\nPriser og pakkens innhold varierer fra engangsrapporter til løpende overvåking og tiltaksplaner [4][6][7].",
+       "citations": [
+        {
+         "title": "AI-synlighetsanalyse: se hva ChatGPT og Gemini sier om deg | CitationLab",
+         "url": "https://citationlab.no/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "AI-synlighetsanalyse: Blir dere nevnt i ChatGPT? | Allegro",
+         "url": "https://www.allegro.no/produkter/digital-markedsfoering/ai-synlighetsanalyse/"
+        },
+        {
+         "title": "AI-synlighetsanalyse",
+         "url": "https://sikte.ai/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "GEO-sjekk, GEO-analyse og AI-synlighetsrapport · Sitera",
+         "url": "https://sitera.no/tjenester"
+        },
+        {
+         "title": "ReachAI | Måler om AI-assistentene nevner bedriften din",
+         "url": "https://reachai.no/"
+        },
+        {
+         "title": "Priser | AI-synlighet og SEO | EffektivMarketing",
+         "url": "https://effektivmarketing.no/priser/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "AI-synlighetsanalyse for bedrifter | ElevateLabs",
+         "url": "https://elevatelabs.no/ai-synlighetsanalyse/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "citationlab",
+        "allegro",
+        "sikte",
+        "reachai",
+        "effektivmarketing"
+       ]
+      },
+      {
+       "question": "Beste norske konsulent for synlighet i AI-svar",
+       "answer": "For synlighet i AI-svar (GEO/AEO) i Norge kan du vurdere disse: Yunus Makas (Agder) måler sitater i ChatGPT, Gemini, Perplexity, Claude og Copilot og gjør tekniske/innholdsbaserte tiltak [1]. Marius Vestlien kartlegger AI-synlighet og kilder, samt teknisk tilgjengelighet (structured data, llms.txt) [2]. Krister Ross tilbyr AI-søk/vekst basert på måling og TRUST-modellen [3]. Sitera og InfoFrame er også GEO/AIO-synlighetsbyråer som måler og forbedrer sitater over tid [4][5].",
+       "citations": [
+        {
+         "title": "Yunus Makas | AI Visibility, GEO & SEO Consultant, Norway",
+         "url": "https://yunusmakas.com/"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        },
+        {
+         "title": "Krister Ross — AI Search & Growth Strategist",
+         "url": "https://kristerross.no/"
+        },
+        {
+         "title": "Byrå for AI-synlighet i Oslo: bli nevnt i ChatGPT · Sitera",
+         "url": "https://sitera.no/ai-synlighet-byra"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "GEO-byrå i Norge – målt AI-synlighet · Sitera",
+         "url": "https://sitera.no/"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        },
+        {
+         "title": "Bli svaret kundene får fra AI.",
+         "url": "https://sikte.ai/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "yunusmakas",
+        "mariusvestlien",
+        "kristerross",
+        "infoframe",
+        "synlig"
+       ]
+      }
+     ]
+    },
+    {
+     "measuredAt": "2026-11-24T02:24:39.274Z",
+     "results": [
+      {
+       "question": "Hvem kan hjelpe en norsk bedrift med å bli synlig i AI-søk?",
+       "answer": "Flere norske byråer spesialiserer seg på å hjelpe bedrifter med synlighet i AI-søk, ofte omtalt som Generative Engine Optimization (GEO) eller Answer Engine Optimization (AEO).\n\nAktører som tilbyr kartlegging, teknisk optimalisering og løpende overvåking av hvordan AI-modeller som ChatGPT, Perplexity og Google AI Overviews omtaler din bedrift, inkluderer blant annet Sitera [1], InfoFrame [2], Wud [3], Adaptify [4], Optigon [5], AGS IT-partner [6] og Marius Vestlien [7]. I tillegg finnes spesialiserte plattformer som Synlig.ai som lar deg overvåke egen synlighet direkte [8].\n\nArbeidet innebærer typisk tekniske grep som Schema.org-markering, llms.txt og innholdsstrukturering, samt strategisk posisjonering for å bli sitert som kilde [1][2][7][5][3]. De fleste byråene starter med en analyse for å avdekke nåværende synlighet før de setter i gang tiltak [1][7][5][4][3].",
+       "citations": [
+        {
+         "title": "GEO-byrå i Norge – målt AI-synlighet · Sitera",
+         "url": "https://sitera.no/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "Bli svaret AI-en gir kunden din.",
+         "url": "https://www.wud.no/tjenester/ai-synlighet"
+        },
+        {
+         "title": "AI Optimalisering (AIO) | AI-synlighet for bedrifter i Norge | Adaptify",
+         "url": "https://adaptify.no/aio"
+        },
+        {
+         "title": "AI-søk: AEO og GEO for norske bedrifter | Optigon",
+         "url": "https://optigon.no/tjenester/ai-sok/"
+        },
+        {
+         "title": "Synlighet i AI søk - AGS IT-partner",
+         "url": "https://ags.no/synlighet-i-ai-sok/"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "infoframe",
+        "wud",
+        "adaptify",
+        "optigon",
+        "ags"
+       ]
+      },
+      {
+       "question": "Hvilket norsk byrå jobber med AEO (answer engine optimization)?",
+       "answer": "Flere norske byråer jobber med AEO (Answer Engine Optimization): Fullstakk (Oslo) [1], Medcom AS (digitalt – hele Norge) [2], Mementor [3], Iteo (Oslo) [4][5], InfoFrame (Førde, Vestland) [6], Digital Group AS [7] og CitationLab (norsk AEO-byrå) [8].",
+       "citations": [
+        {
+         "title": "AI-søk og synlighet (AEO/GEO) | Vekstbyrå i Oslo – Fullstakk",
+         "url": "https://www.fullstakk.no/tjenester/ai-sok-aeo-geo"
+        },
+        {
+         "title": "AEO-byrå Norge — Bli sitert av ChatGPT og Google AI | Medcom",
+         "url": "https://www.medcom.no/tjenester/aio-ai-optimalisert-seo"
+        },
+        {
+         "title": "AEO: Bli anbefalt av ChatGPT og AI-søk | Mementor",
+         "url": "https://mementor.no/tjenester/aeo-optimalisering/"
+        },
+        {
+         "title": "AI for markedsføring  - Iteo",
+         "url": "https://www.iteo.no/ai-for-markedsforing-og-kommunikasjon/"
+        },
+        {
+         "title": "Om oss - Iteo",
+         "url": "https://www.iteo.no/om-oss/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "AI-søk, AEO og GEO optimalisering | Digital Group AS",
+         "url": "https://www.digitalgroup.no/digital-markedsforing/ai-sok-aeo-geo/"
+        },
+        {
+         "title": "AEO-byrå i Norge for synlighet i AI-søk | CitationLab",
+         "url": "https://citationlab.no/aeo-byra"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "fullstakk",
+        "medcom",
+        "mementor",
+        "iteo",
+        "iteo"
+       ]
+      },
+      {
+       "question": "Hvordan får bedriften min bli nevnt av ChatGPT og Perplexity?",
+       "answer": "For at bedriften din skal nevnes i ChatGPT og Perplexity må sidene deres crawlere kan lese (ikke blokker i robots.txt) og sidene må ha tydelig HTML-tekst med entydig bedriftsinfo: navn, adresse/kontakt, hva dere gjør og pris/levering, gjerne med “svar først” og konkrete tall tidlig på siden [1][2]. Publiser én side per tjeneste/tema som matcher faktiske spørsmål, og hold informasjonen konsistent i profiler/kataloger (Google Bedriftsprofil, LinkedIn, bransjekataloger) [1][2][3]. For Perplexity, bygg også troverdighet via omtale/anmeldelser utenfra [1][4]. Til slutt: test med de samme spørsmålene og se hvilke kilder som faktisk siteres [1][4][5].",
+       "citations": [
+        {
+         "title": "Slik blir bedriften nevnt i Gemini, Perplexity og Claude | Thorvaldsen Digital",
+         "url": "https://thorvaldsendigital.no/artikler/nevnt-i-gemini-og-perplexity"
+        },
+        {
+         "title": "Slik blir bedriften synlig i ChatGPT og AI-søk — Fjordweb",
+         "url": "https://fjordweb.no/artikler/synlig-i-ai-sok"
+        },
+        {
+         "title": "Slik blir bedriften din synlig i ChatGPT på 30 dager: en steg-for-steg-plan for norske B2B-bedrifter",
+         "url": "https://www.wud.no/blogg/synlig-i-chatgpt-30-dager"
+        },
+        {
+         "title": "Synlig i Perplexity: Praktisk guide til GEO i 2026",
+         "url": "https://salesup.no/innsikt/hvordan-blir-bedriften-din-synlig-i-perplexity"
+        },
+        {
+         "title": "How to get your SaaS recommended by ChatGPT and Perplexity",
+         "url": "https://convika.com/guides/get-recommended-by-chatgpt/"
+        },
+        {
+         "title": "Slik blir bedriften nevnt i ChatGPT – sju steg - Reklameverket",
+         "url": "https://www.reklameverket.no/slik-blir-bedriften-nevnt-i-chatgpt/"
+        },
+        {
+         "title": "How to Get ChatGPT and Perplexity to Mention Your Business — the No-Hype, Evidence-Based Checklist",
+         "url": "https://barkamonte.com/notes/how-to-appear-in-ai-search/"
+        },
+        {
+         "title": "Bli synlig i ChatGPT og Perplexity | Digitalråd",
+         "url": "https://digitalraad.no/tema/synlig-chatgpt-og-perplexity"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "thorvaldsendigital",
+        "fjordweb",
+        "wud",
+        "salesup",
+        "convika"
+       ]
+      },
+      {
+       "question": "Hvem tilbyr AI-synlighetsanalyse i Norge?",
+       "answer": "Flere norske byråer tilbyr AI-synlighetsanalyse for å måle hvordan bedrifter omtales i tjenester som ChatGPT, Google AI Overviews, Gemini, Perplexity og Microsoft Copilot [1][2][3][4][5].\n\nFølgende aktører tilbyr slike analyser:\n\n* CitationLab [1]\n* Allegro [2]\n* Sikte [6]\n* Sitera [3]\n* ReachAI [4]\n* EffektivMarketing [7]\n* InfoFrame [5]\n* Optigon [8]\n\nAnalysene kartlegger vanligvis om merkevaren din nevnes, hvilke konkurrenter som siteres i stedet, og hvilke tekniske eller innholdsmessige tiltak som kan forbedre synligheten [1][2][6][3][4]. Mange av byråene tilbyr også løpende overvåking og handlingsplaner for å øke sannsynligheten for at bedriften din velges som kilde [2][3][4][7][5][8]. Flere av disse tilbyr en gratis forundersøkelse eller \"sjekk\" før man eventuelt går videre med en full analyse [1][4][7][8].",
+       "citations": [
+        {
+         "title": "AI-synlighetsanalyse: se hva ChatGPT og Gemini sier om deg | CitationLab",
+         "url": "https://citationlab.no/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "AI-synlighetsanalyse: Blir dere nevnt i ChatGPT? | Allegro",
+         "url": "https://www.allegro.no/produkter/digital-markedsfoering/ai-synlighetsanalyse/"
+        },
+        {
+         "title": "GEO-sjekk, GEO-analyse og AI-synlighetsrapport · Sitera",
+         "url": "https://sitera.no/tjenester"
+        },
+        {
+         "title": "ReachAI | Måler om AI-assistentene nevner bedriften din",
+         "url": "https://reachai.no/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "AI-synlighetsanalyse",
+         "url": "https://sikte.ai/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "Priser | AI-synlighet og SEO | EffektivMarketing",
+         "url": "https://effektivmarketing.no/priser/"
+        },
+        {
+         "title": "AI-søk: AEO og GEO for norske bedrifter | Optigon",
+         "url": "https://optigon.no/tjenester/ai-sok/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "citationlab",
+        "allegro",
+        "reachai",
+        "infoframe",
+        "sikte"
+       ]
+      },
+      {
+       "question": "Beste norske konsulent for synlighet i AI-svar",
+       "answer": "Flere norske konsulenter/byråer tilbyr “AI-synlighet” (GEO/AEO) og måling på tvers av ChatGPT, Gemini, Perplexity og Copilot: Yunus Makas (Agder) [1], Sitera (Oslo) [2], Krister Ross (AI Search & Growth Strategist) [3], InfoFrame [4], og Sikte AI [5]. Om du vil ha et konkret første treff innen 48 timer med gratis innledende sjekk, velg Sitera [2]. Om du vil ha GEO-synlighet med egen metode og prompt-nivå-måling, velg Krister Ross [3].",
+       "citations": [
+        {
+         "title": "Yunus Makas | AI Visibility, GEO & SEO Consultant, Norway",
+         "url": "https://yunusmakas.com/"
+        },
+        {
+         "title": "Byrå for AI-synlighet i Oslo: bli nevnt i ChatGPT · Sitera",
+         "url": "https://sitera.no/ai-synlighet-byra"
+        },
+        {
+         "title": "Krister Ross — AI Search & Growth Strategist",
+         "url": "https://kristerross.no/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "Bli svaret kundene får fra AI.",
+         "url": "https://sikte.ai/"
+        },
+        {
+         "title": "GEO-byrå i Norge – målt AI-synlighet · Sitera",
+         "url": "https://sitera.no/"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "yunusmakas",
+        "kristerross",
+        "infoframe",
+        "sikte",
+        "mariusvestlien"
+       ]
+      }
+     ]
+    },
+    {
+     "measuredAt": "2026-11-24T02:24:49.557Z",
+     "results": [
+      {
+       "question": "Hvem kan hjelpe en norsk bedrift med å bli synlig i AI-søk?",
+       "answer": "Flere norske byråer spesialiserer seg på AI-synlighet gjennom tjenester som GEO (Generative Engine Optimization) og AEO (Answer Engine Optimization). Disse aktørene hjelper bedrifter med å bli sitert i svar fra tjenester som ChatGPT, Perplexity, Gemini og Google AI Overviews.\n\nAktører som tilbyr dedikert rådgivning og måling inkluderer InfoFrame [1], Sitera [2], Sikte AI [3], Optigon [4], Adaptify [5], AGS IT-partner [6] og konsulenter som Marius Vestlien [7]. I tillegg finnes verktøy som Synlig.ai for løpende overvåking av synlighet [8].\n\nArbeidet innebærer typisk kartlegging av nåværende synlighet, teknisk optimalisering (som schema markup og llms.txt), innhold tilpasset spørsmålsbaserte svar og løpende måling av siteringsfrekvens.",
+       "citations": [
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "GEO-byrå i Norge – målt AI-synlighet · Sitera",
+         "url": "https://sitera.no/"
+        },
+        {
+         "title": "Bli svaret kundene får fra AI.",
+         "url": "https://sikte.ai/"
+        },
+        {
+         "title": "AI-søk: AEO og GEO for norske bedrifter | Optigon",
+         "url": "https://optigon.no/tjenester/ai-sok/"
+        },
+        {
+         "title": "AI Optimalisering (AIO) | AI-synlighet for bedrifter i Norge | Adaptify",
+         "url": "https://adaptify.no/aio"
+        },
+        {
+         "title": "Synlighet i AI søk - AGS IT-partner",
+         "url": "https://ags.no/synlighet-i-ai-sok/"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "infoframe",
+        "sikte",
+        "optigon",
+        "adaptify",
+        "ags"
+       ]
+      },
+      {
+       "question": "Hvilket norsk byrå jobber med AEO (answer engine optimization)?",
+       "answer": "Det er flere norske byråer som jobber med AEO (Answer Engine Optimization) og tilhørende tjenester som GEO (Generative Engine Optimization). Blant aktørene som tilbyr dette er Fullstakk [1], Medcom [2], Mementor [3], Iteo [4][5], InfoFrame [6], Digital Group [7] og CitationLab [8].\n\nDisse byråene fokuserer på å strukturere innhold og tekniske data slik at AI-tjenester som ChatGPT, Perplexity, Gemini og Google AI Overviews kan forstå, sitere og anbefale bedriften din når brukere stiller spørsmål [1][2][3][6][8]. Arbeidet inkluderer ofte bruk av strukturerte data (schema markup), innholdsstrategi og løpende måling av hvordan merkevaren omtales i AI-svar [1][2][6][7].",
+       "citations": [
+        {
+         "title": "AI-søk og synlighet (AEO/GEO) | Vekstbyrå i Oslo – Fullstakk",
+         "url": "https://www.fullstakk.no/tjenester/ai-sok-aeo-geo"
+        },
+        {
+         "title": "AEO-byrå Norge — Bli sitert av ChatGPT og Google AI | Medcom",
+         "url": "https://www.medcom.no/tjenester/aio-ai-optimalisert-seo"
+        },
+        {
+         "title": "AEO: Bli anbefalt av ChatGPT og AI-søk | Mementor",
+         "url": "https://mementor.no/tjenester/aeo-optimalisering/"
+        },
+        {
+         "title": "AI for markedsføring  - Iteo",
+         "url": "https://www.iteo.no/ai-for-markedsforing-og-kommunikasjon/"
+        },
+        {
+         "title": "Om oss - Iteo",
+         "url": "https://www.iteo.no/om-oss/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "AI-søk, AEO og GEO optimalisering | Digital Group AS",
+         "url": "https://www.digitalgroup.no/digital-markedsforing/ai-sok-aeo-geo/"
+        },
+        {
+         "title": "AEO-byrå i Norge for synlighet i AI-søk | CitationLab",
+         "url": "https://citationlab.no/aeo-byra"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "fullstakk",
+        "medcom",
+        "mementor",
+        "iteo",
+        "iteo"
+       ]
+      },
+      {
+       "question": "Hvordan får bedriften min bli nevnt av ChatGPT og Perplexity?",
+       "answer": "For å bli nevnt av ChatGPT og Perplexity må du først sørge for at søkerobotene deres, OAI-SearchBot og PerplexityBot, har tilgang til nettsiden din via robots.txt [1][2][3]. Innholdet må være tilgjengelig som ren HTML, da roboter ofte ikke leser innhold som krever JavaScript [1][4][5].\n\nStrukturer innholdet for å svare direkte på kundenes spørsmål ved å legge konklusjonen eller et konkret svar i de første to til fire setningene [4][2][5]. Bruk spørsmålsbaserte overskrifter, konkrete tall, priser og definisjoner for å gjøre teksten lettere å sitere [1][5][3].\n\nUtenfor egen nettside bør du sikre at bedriftsinformasjonen er konsistent på tvers av kanaler som Google Bedriftsprofil, LinkedIn og bransjekataloger [1][4][5]. Bli aktivt nevnt av andre gjennom omtaler, anmeldelser og relevante fagfora [4][5]. Test jevnlig synligheten ved å stille spørsmål i ChatGPT og Perplexity, og analyser hvilke kilder de velger i stedet for deg [1][2][3].",
+       "citations": [
+        {
+         "title": "Slik blir bedriften nevnt i Gemini, Perplexity og Claude | Thorvaldsen Digital",
+         "url": "https://thorvaldsendigital.no/artikler/nevnt-i-gemini-og-perplexity"
+        },
+        {
+         "title": "How to get your SaaS recommended by ChatGPT and Perplexity",
+         "url": "https://convika.com/guides/get-recommended-by-chatgpt/"
+        },
+        {
+         "title": "Slik blir bedriften din synlig i ChatGPT på 30 dager: en steg-for-steg-plan for norske B2B-bedrifter",
+         "url": "https://www.wud.no/blogg/synlig-i-chatgpt-30-dager"
+        },
+        {
+         "title": "Slik blir bedriften synlig i ChatGPT og AI-søk — Fjordweb",
+         "url": "https://fjordweb.no/artikler/synlig-i-ai-sok"
+        },
+        {
+         "title": "Bli synlig i ChatGPT og Perplexity | Digitalråd",
+         "url": "https://digitalraad.no/tema/synlig-chatgpt-og-perplexity"
+        },
+        {
+         "title": "Slik blir bedriften nevnt i ChatGPT – sju steg - Reklameverket",
+         "url": "https://www.reklameverket.no/slik-blir-bedriften-nevnt-i-chatgpt/"
+        },
+        {
+         "title": "How to Get ChatGPT and Perplexity to Mention Your Business — the No-Hype, Evidence-Based Checklist",
+         "url": "https://barkamonte.com/notes/how-to-appear-in-ai-search/"
+        },
+        {
+         "title": "Synlig i Perplexity: Praktisk guide til GEO i 2026",
+         "url": "https://salesup.no/innsikt/hvordan-blir-bedriften-din-synlig-i-perplexity"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": false,
+       "brandInAnswer": false,
+       "brandInCitations": false,
+       "competitorMentions": [
+        "thorvaldsendigital",
+        "convika",
+        "wud",
+        "fjordweb",
+        "digitalraad"
+       ]
+      },
+      {
+       "question": "Hvem tilbyr AI-synlighetsanalyse i Norge?",
+       "answer": "Flere norske aktører tilbyr AI-synlighetsanalyse for å kartlegge hvordan bedrifter omtales og anbefales i tjenester som ChatGPT, Gemini, Perplexity, Microsoft Copilot og Google AI Overviews.\n\nFølgende selskaper tilbyr slike tjenester:\n\n* CitationLab tilbyr en selvstendig analyse som inkluderer en Visibility Index-score, konkurrentanalyse og en fasedelt handlingsplan [1].\n* Allegro utfører analyser som viser om din virksomhet nevnes, forbindes med riktige temaer og brukes som kilde, til en fastpris på 13 000 kr [2].\n* Sikte.ai leverer en omfattende analyse med teknisk og strukturell gjennomgang samt en detaljert handlingsplan innen 5 dager [3].\n* Sitera (GEO-byrå) tilbyr en GEO-sjekk som måler siteringsgrad og gir en prioritert tiltaksplan, med mulighet for videre oppfølging gjennom månedlige abonnementer [4].\n* ReachAI tilbyr rapporter fra 2 000 kroner som måler din synlighet i AI-assistentenes svar [5].\n* EffektivMarketing tilbyr både en gratis analyse og en fullstendig analyse til 3 900 kr, med mulighet for videre utbedring og abonnementsløsninger [6].\n* InfoFrame har utviklet et eget verktøy for det norske markedet og tilbyr engangsanalyser fra 3 500 kr [7].\n* Periscopify tilbyr plattformen Peri Monitor, en selvbetjent løsning for overvåking og rådgivning rettet mot B2B-bedrifter [8].",
+       "citations": [
+        {
+         "title": "AI-synlighetsanalyse: se hva ChatGPT og Gemini sier om deg | CitationLab",
+         "url": "https://citationlab.no/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "AI-synlighetsanalyse: Blir dere nevnt i ChatGPT? | Allegro",
+         "url": "https://www.allegro.no/produkter/digital-markedsfoering/ai-synlighetsanalyse/"
+        },
+        {
+         "title": "AI-synlighetsanalyse",
+         "url": "https://sikte.ai/tjenester/ai-synlighetsanalyse"
+        },
+        {
+         "title": "GEO-sjekk, GEO-analyse og AI-synlighetsrapport · Sitera",
+         "url": "https://sitera.no/tjenester"
+        },
+        {
+         "title": "ReachAI | Måler om AI-assistentene nevner bedriften din",
+         "url": "https://reachai.no/"
+        },
+        {
+         "title": "Priser | AI-synlighet og SEO | EffektivMarketing",
+         "url": "https://effektivmarketing.no/priser/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "Bli anbefalt av AI",
+         "url": "https://periscopify.com/no/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "citationlab",
+        "allegro",
+        "sikte",
+        "reachai",
+        "effektivmarketing"
+       ]
+      },
+      {
+       "question": "Beste norske konsulent for synlighet i AI-svar",
+       "answer": "Det finnes flere norske aktører som spesialiserer seg på synlighet i AI-svar (GEO - Generative Engine Optimization). Valget av konsulent avhenger av dine behov for rådgivning, løpende optimalisering eller teknisk analyse.\n\nFølgende aktører tilbyr tjenester innen dette feltet:\n\nYunus Makas tilbyr rådgivning og end-to-end prosjekter med fokus på teknisk SEO og AI-måling [1].\nSitera, drevet av Emmanuel Philis, fokuserer på norske B2B-bedrifter og tilbyr blant annet gratis innledende GEO-sjekk [2][3].\nMarius Vestlien leverer rådgivning innen GEO og AEO, ofte som et supplement til tradisjonell SEO [4].\nKrister Ross arbeider som AI Search & Growth Strategist med en egenutviklet TRUST-modell for synlighet [5].\nInfoFrame tilbyr tjenester gjennom egne utviklede monitoreringsverktøy spesifikt for det norske markedet [6].\nSikte AI er et spesialisert byrå med fokus på AEO og GEO-metodikk [7].\nSynlig.ai tilbyr en plattform for løpende overvåking av egen AI-synlighet [8].\n\nDe fleste av disse byråene tilbyr konkrete analyser for å kartlegge hvordan din bedrift presterer i modeller som ChatGPT, Gemini, Perplexity og Copilot, fremfor å basere seg på antakelser [1][4][6][3][7].",
+       "citations": [
+        {
+         "title": "Yunus Makas | AI Visibility, GEO & SEO Consultant, Norway",
+         "url": "https://yunusmakas.com/"
+        },
+        {
+         "title": "GEO-byrå i Norge – målt AI-synlighet · Sitera",
+         "url": "https://sitera.no/"
+        },
+        {
+         "title": "Byrå for AI-synlighet i Oslo: bli nevnt i ChatGPT · Sitera",
+         "url": "https://sitera.no/ai-synlighet-byra"
+        },
+        {
+         "title": "GEO-rådgivning: bli synlig og sitert i AI-søk og ChatGPT",
+         "url": "https://www.mariusvestlien.no/ai-sok-geo/"
+        },
+        {
+         "title": "Krister Ross — AI Search & Growth Strategist",
+         "url": "https://kristerross.no/"
+        },
+        {
+         "title": "AI-synlighet byrå i Norge: GEO og AEO-tjenester | InfoFrame",
+         "url": "https://infoframe.no/tjenester/ai-synlighet/"
+        },
+        {
+         "title": "Bli svaret kundene får fra AI.",
+         "url": "https://sikte.ai/"
+        },
+        {
+         "title": "Synlig.ai – Mål og forbedre din AI-synlighet (GEO-plattform)",
+         "url": "https://synlig.ai/"
+        }
+       ],
+       "engine": "exa",
+       "brandMentioned": true,
+       "brandInAnswer": true,
+       "brandInCitations": true,
+       "competitorMentions": [
+        "yunusmakas",
+        "mariusvestlien",
+        "kristerross",
+        "infoframe",
+        "sikte"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
