@@ -3173,6 +3173,12 @@ export default {
       });
     }
 
+    // /x/ → 301 /x when only the slashless route exists (11-28: /guide/ and
+    // /blogg/<post>/ 404'd). Real dirs like /priser/ are routes themselves: no loop.
+    if (!routes[pathname] && pathname.length > 1 && pathname.endsWith("/") && routes[pathname.slice(0, -1)]) {
+      return new Response(null, { status: 301, headers: { Location: pathname.slice(0, -1) + url.search } });
+    }
+
     const route = routes[pathname];
     if (route) {
       // Markdown content negotiation — Cloudflare "Agent-Readable" Level 3 check.
