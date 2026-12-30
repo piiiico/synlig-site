@@ -1,56 +1,41 @@
 {
-  "generatedAt": "2026-11-01T07:00:37.218Z",
+  "generatedAt": "2026-12-01T07:00:50.998Z",
   "toolVersion": "1.1",
   "totalCompanies": 72,
-  "successfulAudits": 64,
+  "successfulAudits": 63,
   "ranking": [
     {
       "rank": 1,
       "name": "Hostinger",
       "url": "https://www.hostinger.no",
       "category": "hosting",
-      "totalScore": 82,
+      "totalScore": 84,
       "grade": "B",
       "breakdown": {
         "schema": 19,
         "meta": 13,
-        "content": 23,
-        "technical": 18,
-        "aiSignals": 9
+        "content": 24,
+        "technical": 17,
+        "aiSignals": 11
       }
     },
     {
       "rank": 2,
-      "name": "One.com",
-      "url": "https://www.one.com/no",
-      "category": "hosting",
-      "totalScore": 74,
-      "grade": "B",
-      "breakdown": {
-        "schema": 10,
-        "meta": 11,
-        "content": 19,
-        "technical": 19,
-        "aiSignals": 15
-      }
-    },
-    {
-      "rank": 3,
       "name": "Uniweb",
       "url": "https://www.uniweb.no",
       "category": "hosting",
-      "totalScore": 74,
+      "totalScore": 75,
       "grade": "B",
       "breakdown": {
         "schema": 15,
         "meta": 14,
         "content": 18,
         "technical": 16,
-        "aiSignals": 11
+        "aiSignals": 12
       }
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "Loopia Norge",
       "url": "https://www.loopia.no",
       "category": "hosting",
@@ -65,44 +50,29 @@
       }
     },
     {
-      "rank": 5,
-      "name": "Domene.no",
-      "url": "https://www.domene.no",
+      "rank": 4,
+      "name": "One.com",
+      "url": "https://www.one.com/no",
       "category": "hosting",
-      "totalScore": 72,
+      "totalScore": 73,
       "grade": "B",
       "breakdown": {
-        "schema": 13,
-        "meta": 14,
-        "content": 21,
-        "technical": 16,
-        "aiSignals": 8
+        "schema": 10,
+        "meta": 12,
+        "content": 18,
+        "technical": 18,
+        "aiSignals": 15
       }
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "Webhuset",
       "url": "https://www.webhuset.no",
       "category": "hosting",
-      "totalScore": 71,
+      "totalScore": 70,
       "grade": "B",
       "breakdown": {
         "schema": 11,
-        "meta": 14,
-        "content": 17,
-        "technical": 19,
-        "aiSignals": 10
-      }
-    },
-    {
-      "rank": 7,
-      "name": "Sparebanken Vest",
-      "url": "https://www.spv.no",
-      "category": "finans",
-      "totalScore": 67,
-      "grade": "C",
-      "breakdown": {
-        "schema": 8,
         "meta": 14,
         "content": 16,
         "technical": 19,
@@ -110,18 +80,48 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "name": "Sparebanken Vest",
+      "url": "https://www.spv.no",
+      "category": "finans",
+      "totalScore": 68,
+      "grade": "C",
+      "breakdown": {
+        "schema": 8,
+        "meta": 14,
+        "content": 16,
+        "technical": 18,
+        "aiSignals": 12
+      }
+    },
+    {
+      "rank": 7,
       "name": "Rema 1000",
       "url": "https://www.rema.no",
       "category": "retail",
-      "totalScore": 65,
+      "totalScore": 66,
       "grade": "C",
       "breakdown": {
         "schema": 6,
         "meta": 14,
         "content": 20,
         "technical": 16,
-        "aiSignals": 9
+        "aiSignals": 10
+      }
+    },
+    {
+      "rank": 8,
+      "name": "Domene.no",
+      "url": "https://www.domene.no",
+      "category": "hosting",
+      "totalScore": 64,
+      "grade": "C",
+      "breakdown": {
+        "schema": 9,
+        "meta": 14,
+        "content": 14,
+        "technical": 16,
+        "aiSignals": 11
       }
     },
     {
@@ -201,6 +201,21 @@
     },
     {
       "rank": 14,
+      "name": "If Forsikring",
+      "url": "https://www.if.no",
+      "category": "forsikring",
+      "totalScore": 60,
+      "grade": "C",
+      "breakdown": {
+        "schema": 8,
+        "meta": 12,
+        "content": 16,
+        "technical": 13,
+        "aiSignals": 11
+      }
+    },
+    {
+      "rank": 15,
       "name": "Ruter",
       "url": "https://ruter.no",
       "category": "transport",
@@ -215,7 +230,7 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Yara",
       "url": "https://www.yara.com/",
       "category": "industri",
@@ -230,21 +245,6 @@
       }
     },
     {
-      "rank": 16,
-      "name": "Aker BP",
-      "url": "https://www.akerbp.com",
-      "category": "stavanger",
-      "totalScore": 59,
-      "grade": "C",
-      "breakdown": {
-        "schema": 7,
-        "meta": 13,
-        "content": 15,
-        "technical": 15,
-        "aiSignals": 9
-      }
-    },
-    {
       "rank": 17,
       "name": "Stavanger kommune",
       "url": "https://www.stavanger.kommune.no",
@@ -254,9 +254,9 @@
       "breakdown": {
         "schema": 5,
         "meta": 12,
-        "content": 20,
+        "content": 18,
         "technical": 13,
-        "aiSignals": 9
+        "aiSignals": 11
       }
     },
     {
@@ -276,16 +276,16 @@
     },
     {
       "rank": 19,
-      "name": "Dagbladet",
-      "url": "https://www.dagbladet.no",
-      "category": "media",
+      "name": "OBOS",
+      "url": "https://www.obos.no",
+      "category": "eiendom",
       "totalScore": 59,
       "grade": "C",
       "breakdown": {
-        "schema": 5,
+        "schema": 7,
         "meta": 13,
-        "content": 16,
-        "technical": 16,
+        "content": 15,
+        "technical": 15,
         "aiSignals": 9
       }
     },
@@ -306,17 +306,17 @@
     },
     {
       "rank": 21,
-      "name": "If Forsikring",
-      "url": "https://www.if.no",
-      "category": "forsikring",
+      "name": "Aker BP",
+      "url": "https://www.akerbp.com",
+      "category": "stavanger",
       "totalScore": 58,
       "grade": "C",
       "breakdown": {
-        "schema": 8,
-        "meta": 12,
-        "content": 14,
-        "technical": 13,
-        "aiSignals": 11
+        "schema": 7,
+        "meta": 13,
+        "content": 15,
+        "technical": 15,
+        "aiSignals": 8
       }
     },
     {
@@ -359,9 +359,9 @@
       "breakdown": {
         "schema": 7,
         "meta": 13,
-        "content": 16,
+        "content": 17,
         "technical": 13,
-        "aiSignals": 8
+        "aiSignals": 7
       }
     },
     {
@@ -381,21 +381,36 @@
     },
     {
       "rank": 26,
-      "name": "OBOS",
-      "url": "https://www.obos.no",
-      "category": "eiendom",
+      "name": "TV 2",
+      "url": "https://www.tv2.no",
+      "category": "media",
       "totalScore": 57,
       "grade": "C",
       "breakdown": {
-        "schema": 7,
-        "meta": 13,
-        "content": 15,
+        "schema": 5,
+        "meta": 11,
+        "content": 17,
         "technical": 14,
-        "aiSignals": 8
+        "aiSignals": 10
       }
     },
     {
       "rank": 27,
+      "name": "Nordea",
+      "url": "https://www.nordea.no",
+      "category": "finans",
+      "totalScore": 56,
+      "grade": "C",
+      "breakdown": {
+        "schema": 0,
+        "meta": 12,
+        "content": 19,
+        "technical": 14,
+        "aiSignals": 11
+      }
+    },
+    {
+      "rank": 28,
       "name": "Gjensidige",
       "url": "https://www.gjensidige.no",
       "category": "finans",
@@ -410,7 +425,22 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 29,
+      "name": "Aftenposten",
+      "url": "https://www.aftenposten.no",
+      "category": "media",
+      "totalScore": 56,
+      "grade": "C",
+      "breakdown": {
+        "schema": 4,
+        "meta": 12,
+        "content": 16,
+        "technical": 16,
+        "aiSignals": 8
+      }
+    },
+    {
+      "rank": 30,
       "name": "Norsk Hydro",
       "url": "https://www.hydro.com/no-NO",
       "category": "industri",
@@ -425,7 +455,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 31,
       "name": "Smedvig",
       "url": "https://smedvig.no",
       "category": "stavanger",
@@ -440,7 +470,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 32,
       "name": "Helse Vest",
       "url": "https://www.helse-vest.no",
       "category": "helse",
@@ -455,7 +485,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 33,
       "name": "ProISP",
       "url": "https://www.proisp.no",
       "category": "hosting",
@@ -470,37 +500,22 @@
       }
     },
     {
-      "rank": 32,
-      "name": "Nordea",
-      "url": "https://www.nordea.no",
-      "category": "finans",
+      "rank": 34,
+      "name": "NRK",
+      "url": "https://www.nrk.no",
+      "category": "media",
       "totalScore": 55,
       "grade": "C",
       "breakdown": {
-        "schema": 0,
-        "meta": 12,
-        "content": 18,
-        "technical": 14,
-        "aiSignals": 11
-      }
-    },
-    {
-      "rank": 33,
-      "name": "XXL Sport",
-      "url": "https://www.xxl.no",
-      "category": "retail",
-      "totalScore": 55,
-      "grade": "C",
-      "breakdown": {
-        "schema": 0,
+        "schema": 5,
         "meta": 12,
         "content": 15,
-        "technical": 17,
-        "aiSignals": 11
+        "technical": 16,
+        "aiSignals": 7
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Storebrand",
       "url": "https://www.storebrand.no",
       "category": "finans",
@@ -515,7 +530,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "Avinor",
       "url": "https://avinor.no",
       "category": "transport",
@@ -530,67 +545,22 @@
       }
     },
     {
-      "rank": 36,
-      "name": "Meny",
-      "url": "https://www.meny.no",
-      "category": "retail",
-      "totalScore": 54,
-      "grade": "D",
-      "breakdown": {
-        "schema": 0,
-        "meta": 14,
-        "content": 15,
-        "technical": 15,
-        "aiSignals": 10
-      }
-    },
-    {
       "rank": 37,
-      "name": "Telenor",
-      "url": "https://www.telenor.no",
-      "category": "telekom",
+      "name": "Posten Bring",
+      "url": "https://www.posten.no",
+      "category": "transport",
       "totalScore": 53,
       "grade": "D",
       "breakdown": {
-        "schema": 0,
-        "meta": 14,
-        "content": 14,
-        "technical": 16,
-        "aiSignals": 9
+        "schema": 7,
+        "meta": 11,
+        "content": 12,
+        "technical": 17,
+        "aiSignals": 6
       }
     },
     {
       "rank": 38,
-      "name": "NRK",
-      "url": "https://www.nrk.no",
-      "category": "media",
-      "totalScore": 53,
-      "grade": "D",
-      "breakdown": {
-        "schema": 5,
-        "meta": 12,
-        "content": 14,
-        "technical": 16,
-        "aiSignals": 6
-      }
-    },
-    {
-      "rank": 39,
-      "name": "Aftenposten",
-      "url": "https://www.aftenposten.no",
-      "category": "media",
-      "totalScore": 53,
-      "grade": "D",
-      "breakdown": {
-        "schema": 4,
-        "meta": 12,
-        "content": 15,
-        "technical": 16,
-        "aiSignals": 6
-      }
-    },
-    {
-      "rank": 40,
       "name": "Helse Stavanger",
       "url": "https://helse-stavanger.no",
       "category": "stavanger",
@@ -605,7 +575,67 @@
       }
     },
     {
+      "rank": 39,
+      "name": "Tryg",
+      "url": "https://www.tryg.no",
+      "category": "forsikring",
+      "totalScore": 53,
+      "grade": "D",
+      "breakdown": {
+        "schema": 0,
+        "meta": 13,
+        "content": 17,
+        "technical": 16,
+        "aiSignals": 7
+      }
+    },
+    {
+      "rank": 40,
+      "name": "Hurtigruten",
+      "url": "https://www.hurtigruten.com",
+      "category": "transport",
+      "totalScore": 53,
+      "grade": "D",
+      "breakdown": {
+        "schema": 0,
+        "meta": 14,
+        "content": 17,
+        "technical": 13,
+        "aiSignals": 9
+      }
+    },
+    {
       "rank": 41,
+      "name": "Dagbladet",
+      "url": "https://www.dagbladet.no",
+      "category": "media",
+      "totalScore": 53,
+      "grade": "D",
+      "breakdown": {
+        "schema": 5,
+        "meta": 13,
+        "content": 12,
+        "technical": 16,
+        "aiSignals": 7
+      }
+    },
+    {
+      "rank": 42,
+      "name": "Telenor",
+      "url": "https://www.telenor.no",
+      "category": "telekom",
+      "totalScore": 52,
+      "grade": "D",
+      "breakdown": {
+        "schema": 0,
+        "meta": 14,
+        "content": 14,
+        "technical": 16,
+        "aiSignals": 8
+      }
+    },
+    {
+      "rank": 43,
       "name": "VG",
       "url": "https://www.vg.no",
       "category": "media",
@@ -620,22 +650,37 @@
       }
     },
     {
-      "rank": 42,
-      "name": "Kiwi",
-      "url": "https://kiwi.no",
+      "rank": 44,
+      "name": "XXL Sport",
+      "url": "https://www.xxl.no",
       "category": "retail",
       "totalScore": 52,
       "grade": "D",
       "breakdown": {
         "schema": 0,
         "meta": 12,
-        "content": 17,
-        "technical": 13,
-        "aiSignals": 10
+        "content": 12,
+        "technical": 17,
+        "aiSignals": 11
       }
     },
     {
-      "rank": 43,
+      "rank": 45,
+      "name": "Finn.no",
+      "url": "https://www.finn.no",
+      "category": "tech",
+      "totalScore": 52,
+      "grade": "D",
+      "breakdown": {
+        "schema": 6,
+        "meta": 12,
+        "content": 12,
+        "technical": 16,
+        "aiSignals": 6
+      }
+    },
+    {
+      "rank": 46,
       "name": "Statkraft",
       "url": "https://www.statkraft.no",
       "category": "energi",
@@ -650,22 +695,7 @@
       }
     },
     {
-      "rank": 44,
-      "name": "Posten Bring",
-      "url": "https://www.posten.no",
-      "category": "transport",
-      "totalScore": 51,
-      "grade": "D",
-      "breakdown": {
-        "schema": 7,
-        "meta": 11,
-        "content": 13,
-        "technical": 15,
-        "aiSignals": 5
-      }
-    },
-    {
-      "rank": 45,
+      "rank": 47,
       "name": "Visma",
       "url": "https://www.visma.no",
       "category": "tech",
@@ -680,22 +710,7 @@
       }
     },
     {
-      "rank": 46,
-      "name": "Finn.no",
-      "url": "https://www.finn.no",
-      "category": "tech",
-      "totalScore": 51,
-      "grade": "D",
-      "breakdown": {
-        "schema": 6,
-        "meta": 12,
-        "content": 10,
-        "technical": 16,
-        "aiSignals": 7
-      }
-    },
-    {
-      "rank": 47,
+      "rank": 48,
       "name": "Aker Solutions",
       "url": "https://www.akersolutions.com",
       "category": "industri",
@@ -710,7 +725,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "Serve The World",
       "url": "https://stw.no/no/",
       "category": "hosting",
@@ -719,69 +734,54 @@
       "breakdown": {
         "schema": 0,
         "meta": 13,
-        "content": 15,
+        "content": 14,
+        "technical": 15,
+        "aiSignals": 9
+      }
+    },
+    {
+      "rank": 50,
+      "name": "Meny",
+      "url": "https://www.meny.no",
+      "category": "retail",
+      "totalScore": 50,
+      "grade": "D",
+      "breakdown": {
+        "schema": 0,
+        "meta": 14,
+        "content": 13,
         "technical": 15,
         "aiSignals": 8
       }
     },
     {
-      "rank": 49,
-      "name": "Tryg",
-      "url": "https://www.tryg.no",
-      "category": "forsikring",
+      "rank": 51,
+      "name": "Handelsbanken",
+      "url": "https://www.handelsbanken.no",
+      "category": "finans",
       "totalScore": 50,
       "grade": "D",
       "breakdown": {
-        "schema": 0,
-        "meta": 11,
-        "content": 16,
-        "technical": 16,
+        "schema": 4,
+        "meta": 8,
+        "content": 18,
+        "technical": 13,
         "aiSignals": 7
       }
     },
     {
-      "rank": 50,
-      "name": "TV 2",
-      "url": "https://www.tv2.no",
-      "category": "media",
-      "totalScore": 50,
-      "grade": "D",
-      "breakdown": {
-        "schema": 0,
-        "meta": 11,
-        "content": 13,
-        "technical": 15,
-        "aiSignals": 11
-      }
-    },
-    {
-      "rank": 51,
-      "name": "Hurtigruten",
-      "url": "https://www.hurtigruten.com",
-      "category": "transport",
+      "rank": 52,
+      "name": "Kiwi",
+      "url": "https://kiwi.no",
+      "category": "retail",
       "totalScore": 49,
       "grade": "D",
       "breakdown": {
         "schema": 0,
         "meta": 10,
-        "content": 17,
+        "content": 18,
         "technical": 13,
-        "aiSignals": 9
-      }
-    },
-    {
-      "rank": 52,
-      "name": "Handelsbanken",
-      "url": "https://www.handelsbanken.no",
-      "category": "finans",
-      "totalScore": 49,
-      "grade": "D",
-      "breakdown": {
-        "schema": 4,
-        "meta": 8,
-        "content": 17,
-        "technical": 13,
-        "aiSignals": 7
+        "aiSignals": 8
       }
     },
     {
@@ -801,6 +801,21 @@
     },
     {
       "rank": 54,
+      "name": "Orkla",
+      "url": "https://www.orkla.no",
+      "category": "industri",
+      "totalScore": 48,
+      "grade": "D",
+      "breakdown": {
+        "schema": 0,
+        "meta": 11,
+        "content": 14,
+        "technical": 18,
+        "aiSignals": 5
+      }
+    },
+    {
+      "rank": 55,
       "name": "Domeneshop",
       "url": "https://www.domeneshop.no",
       "category": "hosting",
@@ -815,7 +830,7 @@
       }
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "Lyse",
       "url": "https://www.lyse.no",
       "category": "stavanger",
@@ -830,7 +845,7 @@
       }
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "UiO",
       "url": "https://www.uio.no",
       "category": "utdanning",
@@ -842,21 +857,6 @@
         "content": 13,
         "technical": 13,
         "aiSignals": 8
-      }
-    },
-    {
-      "rank": 57,
-      "name": "Orkla",
-      "url": "https://www.orkla.no",
-      "category": "industri",
-      "totalScore": 46,
-      "grade": "D",
-      "breakdown": {
-        "schema": 0,
-        "meta": 11,
-        "content": 14,
-        "technical": 16,
-        "aiSignals": 5
       }
     },
     {
@@ -891,21 +891,6 @@
     },
     {
       "rank": 60,
-      "name": "Coop",
-      "url": "https://coop.no",
-      "category": "retail",
-      "totalScore": 40,
-      "grade": "D",
-      "breakdown": {
-        "schema": 0,
-        "meta": 9,
-        "content": 12,
-        "technical": 13,
-        "aiSignals": 6
-      }
-    },
-    {
-      "rank": 61,
       "name": "UiB",
       "url": "https://www.uib.no",
       "category": "utdanning",
@@ -920,7 +905,7 @@
       }
     },
     {
-      "rank": 62,
+      "rank": 61,
       "name": "Power",
       "url": "https://www.power.no",
       "category": "retail",
@@ -935,7 +920,7 @@
       }
     },
     {
-      "rank": 63,
+      "rank": 62,
       "name": "Interhost",
       "url": "https://www.interhost.no",
       "category": "hosting",
@@ -950,7 +935,7 @@
       }
     },
     {
-      "rank": 64,
+      "rank": 63,
       "name": "SpareBank 1 SR-Bank",
       "url": "https://www.sr-bank.no",
       "category": "finans",
@@ -980,6 +965,11 @@
       "name": "Norwegian",
       "url": "https://www.norwegian.com/no",
       "error": "HTTP 403"
+    },
+    {
+      "name": "Coop",
+      "url": "https://coop.no",
+      "error": "HTTP 200 soft-block (0b body)"
     },
     {
       "name": "Universitetet i Stavanger",
