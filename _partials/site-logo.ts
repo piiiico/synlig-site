@@ -19,11 +19,11 @@ export const LOGO_CSS =
 export const CHROME_CSS =
   `*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}` +
   `html{-webkit-font-smoothing:antialiased;scroll-padding-top:6rem}` +
-  `body{font-family:var(--font-sans);background:var(--color-wash);color:var(--color-ink);line-height:1.6}` +
-  `nav{position:sticky;top:0;z-index:100;background:var(--color-wash);border-bottom:1px solid var(--color-line)}` +
+  `body{font-family:var(--font-sans);background:var(--color-paper);color:var(--color-ink);line-height:1.6}` +
+  `nav{position:sticky;top:0;z-index:100;background:var(--color-paper);border-bottom:1px solid var(--color-line)}` +
   `.nav-inner{max-width:1100px;margin:0 auto;padding:0 24px;height:64px;display:flex;justify-content:space-between;align-items:center;gap:24px}` +
   `.nav-links{list-style:none;display:flex;gap:24px;align-items:center}` +
-  `.nav-links a{color:var(--color-muted);text-decoration:none;font-size:.95rem;font-weight:500}` +
+  `.nav-links a{color:var(--color-muted);text-decoration:none;font-size:.95rem;font-weight:400}` +
   `.nav-links a:hover,.nav-links a[aria-current]{color:var(--color-ink)}` +
   `.nav-links .nav-cta{background:var(--color-ink);color:var(--color-paper);padding:8px 16px;border-radius:5px;position:relative}` +
   `.nav-cta::after{content:"";position:absolute;inset:50% 0 auto;transform:translateY(-50%);height:44px}` +

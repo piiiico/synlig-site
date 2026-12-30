@@ -18,13 +18,13 @@
   --font-sans: "Overpass", sans-serif;
   --font-mono: ui-monospace, monospace;
   --color-paper: #ffffff;
-  --color-wash: #e9ecee;
+  --color-wash: #f3f5f7;
   --color-ink: #111418;
   --color-muted: #4a525a;
-  --color-line: #c9ced3;
+  --color-line: #dde2e7;
   --color-brand: #00508f;
   --color-brand-ink: #00508f;
-  --color-brand-wash: #e9ecee;
+  --color-brand-wash: #eaf1f7;
   --color-deep: #00508f;
   --color-alert: #a3150f;
   --color-warn: #f6b400;
@@ -46,7 +46,7 @@ html {
 body {
   font-family: var(--font-sans);
   color: var(--color-ink);
-  background: var(--color-wash);
+  background: var(--color-paper);
   font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -61,10 +61,10 @@ body {
     @apply mx-auto w-full max-w-3xl px-6;
   }
   .section-label {
-    @apply mb-3 text-base font-bold text-muted;
+    @apply mb-4 text-sm text-muted;
   }
   .section-header h2 {
-    @apply text-3xl font-extrabold text-ink sm:text-[2.1rem];
+    @apply text-3xl font-extrabold tracking-tight text-ink sm:text-[2.1rem];
   }
   .section-header p {
     @apply mt-3 max-w-2xl text-lg text-muted;
@@ -75,7 +75,7 @@ body {
 
   /* ── Navigation ─────────────────────────────────────────────────────── */
   .nav-links a {
-    @apply text-base font-bold text-ink no-underline hover:text-brand;
+    @apply text-base text-muted no-underline hover:text-ink;
   }
   .nav-cta {
     @apply rounded-md border border-ink px-3 py-1.5 !text-ink hover:bg-ink hover:!text-paper;
@@ -83,7 +83,7 @@ body {
 
   /* ── Hero ───────────────────────────────────────────────────────────── */
   .hero-badge {
-    @apply text-base font-bold text-muted;
+    @apply text-base text-muted;
   }
   .hero-sub {
     @apply mt-5 max-w-[34ch] text-xl leading-relaxed text-muted;
@@ -118,22 +118,22 @@ body {
   /* ── Skiltet (signatur): blått panel, 14px radius, 3px hvit innfelt ramme,
      målte rader høyrejustert som kilometer på et vegskilt. */
   .sign {
-    @apply rounded-[14px] bg-brand p-1.5 text-paper;
+    @apply rounded-card bg-brand text-paper;
   }
   .sign > div {
-    @apply rounded-[10px] border-[3px] border-paper px-6 pb-5 pt-6;
+    @apply px-7 pb-6 pt-7 sm:px-9 sm:pb-7 sm:pt-8;
   }
   .sign-q {
     @apply text-[21px] font-extrabold leading-tight sm:text-[25px];
   }
   .sign-row {
-    @apply mt-3.5 grid grid-cols-[84px_1fr_auto] items-baseline gap-3.5 border-t-2 border-paper pb-2.5 pt-3.5 sm:grid-cols-[110px_1fr_auto];
+    @apply mt-4 grid grid-cols-[84px_1fr_auto] items-baseline gap-3.5 border-t border-paper pb-2.5 pt-4 sm:grid-cols-[110px_1fr_auto];
   }
   .sign-e {
-    @apply text-[22px] font-extrabold;
+    @apply text-[19px] font-bold;
   }
   .sign-n {
-    @apply text-right text-[30px] font-extrabold;
+    @apply text-right text-[28px] font-extrabold;
   }
   .sign-d {
     @apply flex min-w-0 flex-wrap gap-x-3 text-[15px] leading-normal;
@@ -142,13 +142,13 @@ body {
     @apply rounded-[3px] bg-paper px-1.5 font-bold text-brand;
   }
   .tag {
-    @apply mt-3.5 inline-block rounded bg-warn px-2.5 py-1 text-sm font-bold text-ink;
+    @apply mt-5 inline-block rounded border border-paper px-2.5 py-1 text-[13px] text-paper;
   }
   .board {
-    @apply mb-16 rounded-[14px] bg-paper px-4 py-5 sm:px-8 sm:py-7;
+    @apply mb-20 rounded-card border border-line bg-paper px-4 py-6 sm:px-9 sm:py-8;
   }
   .board h2 {
-    @apply text-2xl font-extrabold;
+    @apply text-2xl font-extrabold tracking-tight;
   }
   .board table {
     @apply mt-3.5 w-full border-collapse text-base;
@@ -454,8 +454,8 @@ body {
 
 :root {
   /* names the hand-written pages and render-audit-cta.ts read */
-  --bg: var(--color-wash);
-  --bg-raised: var(--color-paper);
+  --bg: var(--color-paper);
+  --bg-raised: var(--color-wash);
   --border: var(--color-line);
   --text: var(--color-ink);
   --text-dim: var(--color-muted);
