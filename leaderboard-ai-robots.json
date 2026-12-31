@@ -1,0 +1,2784 @@
+{
+  "measuredAt": "2026-12-01T07:01:24.631Z",
+  "method": "To lag, samme kjøring. (1) ERKLÆRING: GET <origin>/robots.txt under vår egen deklarerte user-agent, deretter per-user-agent-gruppeparsing (RFC 9309) for 14 dokumenterte AI-crawlere (GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User, ClaudeBot, Claude-User, anthropic-ai, Google-Extended, CCBot, Applebot-Extended, Bytespider, Amazonbot, meta-externalagent). (2) KANT: GET forsiden 9 ganger — to kontroller (vår egen deklarerte AI-agent-UA, og en ukjent, ærlig deklarert bot fra samme IP), én per AI-crawler som avgjør om du er synlig i et svar i dag (OAI-SearchBot, Claude-SearchBot, PerplexityBot, ChatGPT-User), og én per korroborasjons-UA som måles men aldri inngår i et verdikt (ClaudeBot, Google-Extended, DeepSeekBot — trenings-crawler og robots.txt-token uten egen HTTP-UA) — og sammenlign statuskodene. Den ukjente boten avgjør om et avslag gjelder AI-crawlere eller bare ikke-nettlesere. Hvert avvik re-probes til 3 identiske kjøringer og publiseres bare hvis den blokkerte mengden er lik i alle. Dekker alle 72 selskapene på leaderboardet — både rangerte og ikke-målbare.",
+  "why": "Leaderboardets audit-bot identifiserer seg som 'AEO-Audit/1.0' og kjører fra datasenter-IP. Bot-beskyttelse (Akamai/Cloudflare/Imperva) stenger den klassen crawlere, mens de samme sidene ofte slipper gjennom AI-selskapenes egne, publiserte crawlere. En 403 til oss er derfor IKKE bevis for at AI-assistenter er stengt ute. robots.txt er det ene laget selskapet selv publiserer — men det er autoritativt på hva de ERKLÆRER, ikke på hva kanten faktisk SLIPPER GJENNOM. Derfor spør vi også som crawlerne selv: en WAF-regel som avviser OAI-SearchBot er usynlig i robots.txt, og OpenAIs egen dokumentasjon sier at sider som er ute av OAI-SearchBot ikke vises i ChatGPT-søkesvar.",
+  "coverage": {
+    "companies": 72,
+    "blocks": 8,
+    "allows": 57,
+    "unreadable": 5,
+    "unreachable": 2,
+    "edge": {
+      "parity": 63,
+      "ua-differential-block": 1,
+      "browser-also-blocked": 8
+    }
+  },
+  "sites": {
+    "Hostinger": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 11,
+      "aiAgentsBlocked": 1,
+      "namedNotBlocked": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ChatGPT-User",
+        "PerplexityBot",
+        "Perplexity-User",
+        "ClaudeBot",
+        "Claude-User",
+        "Google-Extended",
+        "CCBot",
+        "meta-externalagent"
+      ],
+      "blockedAgents": [
+        "Bytespider"
+      ],
+      "verdict": "blocks",
+      "homepageBrowserUA": 200,
+      "note": "1 navngitte AI-agenter har Disallow: / (Bytespider)",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Uniweb": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Loopia Norge": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "One.com": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Webhuset": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Sparebanken Vest": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Rema 1000": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Domene.no": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Opera": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Kahoot": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Thon Hotels": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Nordhost": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Schibsted": {
+      "robotsStatus": 202,
+      "aiAgentsNamed": null,
+      "aiAgentsBlocked": null,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "unreadable",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt svarer HTTP 202 for oss — vi kan ikke avgjøre AI-tilgang utenfra",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "If Forsikring": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Ruter": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 9,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ChatGPT-User",
+        "PerplexityBot",
+        "Perplexity-User",
+        "ClaudeBot",
+        "Claude-User",
+        "Google-Extended",
+        "Applebot-Extended"
+      ],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir 9 AI-agenter (GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User, ClaudeBot, Claude-User, Google-Extended, Applebot-Extended) uten å stenge dem",
+      "edge": {
+        "verdict": "ua-differential-block",
+        "botsBlocked": [
+          "ChatGPT-User",
+          "PerplexityBot"
+        ],
+        "replicates": "3/3",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          },
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          },
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten slipper vår deklarerte kontroll inn, men avviser ChatGPT-User, PerplexityBot (3/3 identiske kjøringer) — en regel rettet mot én leverandør, som robots.txt ikke viser"
+      }
+    },
+    "Yara": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Stavanger kommune": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Oslo Universitetssykehus": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "OBOS": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Strawberry Hotels": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Aker BP": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Kongsberg Gruppen": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Equinor": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Vy": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 2,
+      "aiAgentsBlocked": 2,
+      "namedNotBlocked": [],
+      "blockedAgents": [
+        "CCBot",
+        "Bytespider"
+      ],
+      "verdict": "blocks",
+      "homepageBrowserUA": 200,
+      "note": "2 navngitte AI-agenter har Disallow: / (CCBot, Bytespider)",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Stavanger Aftenblad": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 10,
+      "aiAgentsBlocked": 9,
+      "namedNotBlocked": [
+        "OAI-SearchBot"
+      ],
+      "blockedAgents": [
+        "PerplexityBot",
+        "ClaudeBot",
+        "anthropic-ai",
+        "Google-Extended",
+        "CCBot",
+        "Applebot-Extended",
+        "Bytespider",
+        "Amazonbot",
+        "meta-externalagent"
+      ],
+      "verdict": "blocks",
+      "homepageBrowserUA": 200,
+      "note": "9 navngitte AI-agenter har Disallow: / (PerplexityBot, ClaudeBot, anthropic-ai, Google-Extended, CCBot, Applebot-Extended, Bytespider, Amazonbot, meta-externalagent)",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "TV 2": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 12,
+      "aiAgentsBlocked": 12,
+      "namedNotBlocked": [],
+      "blockedAgents": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ChatGPT-User",
+        "PerplexityBot",
+        "Perplexity-User",
+        "ClaudeBot",
+        "anthropic-ai",
+        "CCBot",
+        "Applebot-Extended",
+        "Bytespider",
+        "Amazonbot",
+        "meta-externalagent"
+      ],
+      "verdict": "blocks",
+      "homepageBrowserUA": 200,
+      "note": "12 navngitte AI-agenter har Disallow: / (GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User, ClaudeBot, anthropic-ai, CCBot, Applebot-Extended, Bytespider, Amazonbot, meta-externalagent)",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Nordea": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Gjensidige": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Aftenposten": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 10,
+      "aiAgentsBlocked": 9,
+      "namedNotBlocked": [
+        "OAI-SearchBot"
+      ],
+      "blockedAgents": [
+        "PerplexityBot",
+        "ClaudeBot",
+        "anthropic-ai",
+        "Google-Extended",
+        "CCBot",
+        "Applebot-Extended",
+        "Bytespider",
+        "Amazonbot",
+        "meta-externalagent"
+      ],
+      "verdict": "blocks",
+      "homepageBrowserUA": 200,
+      "note": "9 navngitte AI-agenter har Disallow: / (PerplexityBot, ClaudeBot, anthropic-ai, Google-Extended, CCBot, Applebot-Extended, Bytespider, Amazonbot, meta-externalagent)",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Norsk Hydro": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Smedvig": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Helse Vest": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "ProISP": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "NRK": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 13,
+      "aiAgentsBlocked": 13,
+      "namedNotBlocked": [],
+      "blockedAgents": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ChatGPT-User",
+        "PerplexityBot",
+        "ClaudeBot",
+        "Claude-User",
+        "anthropic-ai",
+        "Google-Extended",
+        "CCBot",
+        "Applebot-Extended",
+        "Bytespider",
+        "Amazonbot",
+        "meta-externalagent"
+      ],
+      "verdict": "blocks",
+      "homepageBrowserUA": 200,
+      "note": "13 navngitte AI-agenter har Disallow: / (GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-User, anthropic-ai, Google-Extended, CCBot, Applebot-Extended, Bytespider, Amazonbot, meta-externalagent)",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Storebrand": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Avinor": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Posten Bring": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Helse Stavanger": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Tryg": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Hurtigruten": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Dagbladet": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 14,
+      "aiAgentsBlocked": 14,
+      "namedNotBlocked": [],
+      "blockedAgents": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ChatGPT-User",
+        "PerplexityBot",
+        "Perplexity-User",
+        "ClaudeBot",
+        "Claude-User",
+        "anthropic-ai",
+        "Google-Extended",
+        "CCBot",
+        "Applebot-Extended",
+        "Bytespider",
+        "Amazonbot",
+        "meta-externalagent"
+      ],
+      "verdict": "blocks",
+      "homepageBrowserUA": 200,
+      "note": "14 navngitte AI-agenter har Disallow: / (GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User, ClaudeBot, Claude-User, anthropic-ai, Google-Extended, CCBot, Applebot-Extended, Bytespider, Amazonbot, meta-externalagent)",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Telenor": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "VG": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 10,
+      "aiAgentsBlocked": 9,
+      "namedNotBlocked": [
+        "OAI-SearchBot"
+      ],
+      "blockedAgents": [
+        "PerplexityBot",
+        "ClaudeBot",
+        "anthropic-ai",
+        "Google-Extended",
+        "CCBot",
+        "Applebot-Extended",
+        "Bytespider",
+        "Amazonbot",
+        "meta-externalagent"
+      ],
+      "verdict": "blocks",
+      "homepageBrowserUA": 200,
+      "note": "9 navngitte AI-agenter har Disallow: / (PerplexityBot, ClaudeBot, anthropic-ai, Google-Extended, CCBot, Applebot-Extended, Bytespider, Amazonbot, meta-externalagent)",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "XXL Sport": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Finn.no": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 11,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ChatGPT-User",
+        "ClaudeBot",
+        "anthropic-ai",
+        "Google-Extended",
+        "CCBot",
+        "Applebot-Extended",
+        "Bytespider",
+        "Amazonbot",
+        "meta-externalagent"
+      ],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir 11 AI-agenter (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, anthropic-ai, Google-Extended, CCBot, Applebot-Extended, Bytespider, Amazonbot, meta-externalagent) uten å stenge dem",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Statkraft": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Visma": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Aker Solutions": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Serve The World": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Meny": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Handelsbanken": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Kiwi": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Eiendomsmegler 1": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Orkla": {
+      "robotsStatus": 0,
+      "aiAgentsNamed": null,
+      "aiAgentsBlocked": null,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "unreachable",
+      "homepageBrowserUA": 200,
+      "note": "ingen respons på robots.txt innen tidsavbrudd",
+      "edge": {
+        "verdict": "browser-also-blocked",
+        "botsBlocked": [],
+        "replicates": "0/3",
+        "runs": [
+          {
+            "chrome": -1,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          },
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          },
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "forsiden svarer ikke vår deklarerte kontroll heller, så et bot-avslag er ikke tilskrivbart"
+      }
+    },
+    "Domeneshop": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Lyse": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "UiO": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Nettvert": {
+      "robotsStatus": 404,
+      "aiAgentsNamed": null,
+      "aiAgentsBlocked": null,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "unreadable",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt svarer HTTP 404 for oss — vi kan ikke avgjøre AI-tilgang utenfra",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "NTNU": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "UiB": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Power": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Interhost": {
+      "robotsStatus": 404,
+      "aiAgentsNamed": null,
+      "aiAgentsBlocked": null,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "unreadable",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt svarer HTTP 404 for oss — vi kan ikke avgjøre AI-tilgang utenfra",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "SpareBank 1 SR-Bank": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "DNB": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "SAS": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 403,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "browser-also-blocked",
+        "botsBlocked": [],
+        "replicates": "0/3",
+        "runs": [
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          }
+        ],
+        "note": "forsiden svarer ikke vår deklarerte kontroll heller, så et bot-avslag er ikke tilskrivbart"
+      }
+    },
+    "Norwegian": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 403,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "browser-also-blocked",
+        "botsBlocked": [],
+        "replicates": "0/3",
+        "runs": [
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          }
+        ],
+        "note": "forsiden svarer ikke vår deklarerte kontroll heller, så et bot-avslag er ikke tilskrivbart"
+      }
+    },
+    "Coop": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 200,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "parity",
+        "botsBlocked": [],
+        "replicates": "1/1",
+        "runs": [
+          {
+            "chrome": 200,
+            "neutral": 200,
+            "bots": {
+              "OAI-SearchBot": 200,
+              "Claude-SearchBot": 200,
+              "PerplexityBot": 200,
+              "ChatGPT-User": 200
+            },
+            "corroboration": {
+              "ClaudeBot": 200,
+              "Google-Extended": 200,
+              "DeepSeekBot": 200
+            }
+          }
+        ],
+        "note": "kanten svarer AI-crawler-UA-er likt som vår deklarerte kontroll"
+      }
+    },
+    "Universitetet i Stavanger": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 403,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "browser-also-blocked",
+        "botsBlocked": [],
+        "replicates": "0/3",
+        "runs": [
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          }
+        ],
+        "note": "forsiden svarer ikke vår deklarerte kontroll heller, så et bot-avslag er ikke tilskrivbart"
+      }
+    },
+    "Mathiesen-Eiendom": {
+      "robotsStatus": 0,
+      "aiAgentsNamed": null,
+      "aiAgentsBlocked": null,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "unreachable",
+      "homepageBrowserUA": null,
+      "note": "ingen respons på robots.txt innen tidsavbrudd",
+      "edge": {
+        "verdict": "browser-also-blocked",
+        "botsBlocked": [],
+        "replicates": "0/3",
+        "runs": [
+          {
+            "chrome": -1,
+            "neutral": -1,
+            "bots": {
+              "OAI-SearchBot": -1,
+              "Claude-SearchBot": -1,
+              "PerplexityBot": -1,
+              "ChatGPT-User": -1
+            },
+            "corroboration": {
+              "ClaudeBot": -1,
+              "Google-Extended": -1,
+              "DeepSeekBot": -1
+            }
+          },
+          {
+            "chrome": -1,
+            "neutral": -1,
+            "bots": {
+              "OAI-SearchBot": -1,
+              "Claude-SearchBot": -1,
+              "PerplexityBot": -1,
+              "ChatGPT-User": -1
+            },
+            "corroboration": {
+              "ClaudeBot": -1,
+              "Google-Extended": -1,
+              "DeepSeekBot": -1
+            }
+          },
+          {
+            "chrome": -1,
+            "neutral": -1,
+            "bots": {
+              "OAI-SearchBot": -1,
+              "Claude-SearchBot": -1,
+              "PerplexityBot": -1,
+              "ChatGPT-User": -1
+            },
+            "corroboration": {
+              "ClaudeBot": -1,
+              "Google-Extended": -1,
+              "DeepSeekBot": -1
+            }
+          }
+        ],
+        "note": "forsiden svarer ikke vår deklarerte kontroll heller, så et bot-avslag er ikke tilskrivbart"
+      }
+    },
+    "Elkjøp": {
+      "robotsStatus": 403,
+      "aiAgentsNamed": null,
+      "aiAgentsBlocked": null,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "unreadable",
+      "homepageBrowserUA": 403,
+      "note": "robots.txt svarer HTTP 403 for oss — vi kan ikke avgjøre AI-tilgang utenfra",
+      "edge": {
+        "verdict": "browser-also-blocked",
+        "botsBlocked": [],
+        "replicates": "0/3",
+        "runs": [
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          }
+        ],
+        "note": "forsiden svarer ikke vår deklarerte kontroll heller, så et bot-avslag er ikke tilskrivbart"
+      }
+    },
+    "Komplett": {
+      "robotsStatus": 403,
+      "aiAgentsNamed": null,
+      "aiAgentsBlocked": null,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "unreadable",
+      "homepageBrowserUA": 403,
+      "note": "robots.txt svarer HTTP 403 for oss — vi kan ikke avgjøre AI-tilgang utenfra",
+      "edge": {
+        "verdict": "browser-also-blocked",
+        "botsBlocked": [],
+        "replicates": "0/3",
+        "runs": [
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          }
+        ],
+        "note": "forsiden svarer ikke vår deklarerte kontroll heller, så et bot-avslag er ikke tilskrivbart"
+      }
+    },
+    "Widerøe": {
+      "robotsStatus": 200,
+      "aiAgentsNamed": 0,
+      "aiAgentsBlocked": 0,
+      "namedNotBlocked": [],
+      "blockedAgents": [],
+      "verdict": "allows",
+      "homepageBrowserUA": 403,
+      "note": "robots.txt navngir ingen AI-agent — ingen AI-spesifikk blokade",
+      "edge": {
+        "verdict": "browser-also-blocked",
+        "botsBlocked": [],
+        "replicates": "0/3",
+        "runs": [
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          },
+          {
+            "chrome": 403,
+            "neutral": 403,
+            "bots": {
+              "OAI-SearchBot": 403,
+              "Claude-SearchBot": 403,
+              "PerplexityBot": 403,
+              "ChatGPT-User": 403
+            },
+            "corroboration": {
+              "ClaudeBot": 403,
+              "Google-Extended": 403,
+              "DeepSeekBot": 403
+            }
+          }
+        ],
+        "note": "forsiden svarer ikke vår deklarerte kontroll heller, så et bot-avslag er ikke tilskrivbart"
+      }
+    }
+  }
+}

@@ -1,16 +1,14 @@
 /**
- * The ONE logo (Vegvisning, 2026-10-28): a blue sign square with a white inset
- * rule carrying «S», wordmark «Synlig». Håkon 10-26: «forskjellige … størrelser
- * på logo». Every page renders this string — Base.astro imports it, build.ts
- * injects it into the static pages — so design-gate.ts reads exactly one variant.
- * Its CSS lives with the tokens (src/styles/global.css `.logo`); LOGO_CSS is the
- * same rule for pages that do not load global.css.
+ * The ONE logo (Signal, 2026-12-31): plain-text wordmark «Synlig» in the
+ * display face — no sign square, no sticker (rebrand runde 2, Håkon 12-31).
+ * Every page renders this string — Base.astro imports it, build.ts injects it
+ * into the static pages — so design-gate.ts reads exactly one variant.
+ * LOGO_CSS is the same rule for pages that do not load global.css.
  */
-export const LOGO_HTML = `<a href="/" class="logo" aria-label="Synlig — til forsiden"><i aria-hidden="true">S</i>Synlig</a>`;
+export const LOGO_HTML = `<a href="/" class="logo" aria-label="Synlig — til forsiden">Synlig</a>`;
 
 export const LOGO_CSS =
-  `.logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:22px;line-height:1;color:var(--color-ink);text-decoration:none}` +
-  `.logo i{width:30px;height:30px;border-radius:5px;background:var(--color-brand);box-shadow:inset 0 0 0 2px var(--color-brand),inset 0 0 0 4px var(--color-paper);display:grid;place-items:center;padding-top:3px;color:var(--color-paper);font-style:normal;font-size:17px}`;
+  `.logo{font-family:var(--font-display);font-weight:430;font-size:24px;line-height:1;letter-spacing:-0.005em;color:var(--color-ink);text-decoration:none}`;
 
 /** Shared chrome for the static pages (phase 2, 10-28): reset, ground, nav, footer.
  *  build.ts injects it BEFORE each page's own <style>, so a page rule still wins.
@@ -20,6 +18,7 @@ export const CHROME_CSS =
   `*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}` +
   `html{-webkit-font-smoothing:antialiased;scroll-padding-top:6rem}` +
   `body{font-family:var(--font-sans);background:var(--color-paper);color:var(--color-ink);line-height:1.6}` +
+  `h1,h2,h3{font-family:var(--font-display);font-weight:430;letter-spacing:-.005em}h1{line-height:1.06}` +
   `nav{position:sticky;top:0;z-index:100;background:var(--color-paper);border-bottom:1px solid var(--color-line)}` +
   `.nav-inner{max-width:1100px;margin:0 auto;padding:0 24px;height:64px;display:flex;justify-content:space-between;align-items:center;gap:24px}` +
   `.nav-links{list-style:none;display:flex;gap:24px;align-items:center}` +

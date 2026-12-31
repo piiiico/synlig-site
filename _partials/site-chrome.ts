@@ -13,7 +13,8 @@ const vars = [...(theme.match(/@theme\s*\{([\s\S]*?)\n\}/)?.[1] ?? "").matchAll(
 if (vars.length < 10) throw new Error(`site chrome: ${vars.length} tokens parsed from global.css @theme (floor 10)`);
 export const TOKEN_COUNT = vars.length;
 
-// U+B7 excluded: Overpass marks «·» as a combining mark (GDEF class 3) → zero advance, «Guide ·AEO».
-const faces = [400, 700, 800].map((w) => `@font-face{font-family:"Overpass";src:url("/fonts/overpass/overpass-${w}.woff2") format("woff2");font-weight:${w === 700 ? "500 700" : w};font-display:swap;unicode-range:U+0-B6,U+B8-10FFFF}`).join("");
+const faces =
+  `@font-face{font-family:"Fraunces";src:url("/fonts/fraunces/fraunces-var.woff2") format("woff2");font-weight:400 600;font-display:swap}` +
+  `@font-face{font-family:"Instrument Sans";src:url("/fonts/instrument-sans/instrument-sans-var.woff2") format("woff2");font-weight:400 700;font-display:swap}`;
 
 export const SITE_CHROME_STYLE = `<style>${faces}:root{${vars.join(";")}}${CHROME_CSS}${LOGO_CSS}</style>`;

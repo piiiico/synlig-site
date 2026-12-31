@@ -1,35 +1,63 @@
 @import "tailwindcss";
 
-/* Synlig — «Vegvisning» (2026-10-28). Statens vegvesen direction signs as
-   the model: blue panel, white rule, black text on light ground; yellow ONLY
-   on date/measured tags, red ONLY for a loss. One family (Overpass, the sign
-   lettering), sentence case, no eyebrows, no gradients, no pills.
-   Every colour on the site is one of the tokens below — design-gate.ts counts
-   the shipped HTML (≤12 colours, 1 logo, ≤2 font stacks). No alpha variants:
-   each `/NN` emits a new literal. */
-/* U+B7 left out: Overpass classes «·» as a mark (zero advance) — the fallback draws it. */
-@font-face { font-family: "Overpass"; src: url("/fonts/overpass/overpass-400.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0-B6, U+B8-10FFFF; }
-@font-face { font-family: "Overpass"; src: url("/fonts/overpass/overpass-700.woff2") format("woff2"); font-weight: 500 700; font-display: swap; unicode-range: U+0-B6, U+B8-10FFFF; }
-@font-face { font-family: "Overpass"; src: url("/fonts/overpass/overpass-800.woff2") format("woff2"); font-weight: 800; font-display: swap; unicode-range: U+0-B6, U+B8-10FFFF; }
+/* Synlig — «Signal» (2026-12-31, rebrand runde 2; Håkon 12-31: «fremdeles
+   stygg» — se Nordic Lithium / blomsterkollektivet.no, Martes prinsipper).
+   Identitet: varm papirgrunn, dyp mettet blekk, ÉN vivid aksent — signal-
+   oransje (refleksvest: synlig = high-vis). Fraunces display på vekt 430,
+   Instrument Sans brødtekst, sporede VERSALER som etiketter. Hierarki via
+   STØRRELSE og LUFT, aldri vekt. Spec: DESIGN.md.
+   Design-gate.ts teller den leverte HTML-en (≤12 farger, 1 logo, ≤3 stacks).
+   No alpha variants: each `/NN` emits a new literal. */
+@font-face { font-family: "Fraunces"; src: url("/fonts/fraunces/fraunces-var.woff2") format("woff2"); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("/fonts/instrument-sans/instrument-sans-var.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
 
 @theme {
   --color-*: initial;
   --font-*: initial;
-  --font-sans: "Overpass", sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Instrument Sans", sans-serif;
   --font-mono: ui-monospace, monospace;
-  --color-paper: #ffffff;
-  --color-wash: #f3f5f7;
-  --color-ink: #111418;
-  --color-muted: #4a525a;
-  --color-line: #dde2e7;
-  --color-brand: #00508f;
-  --color-brand-ink: #00508f;
-  --color-brand-wash: #eaf1f7;
-  --color-deep: #00508f;
-  --color-alert: #a3150f;
-  --color-warn: #f6b400;
-  --radius-card: 14px;
-  --radius-md: 5px;
+  /* Kanonisk palett — norske navn. Aliasene under er rollene komponentene
+     allerede bruker; én literal per farge, resten var(). */
+  --color-papir: #faf6ee;   /* varm papirgrunn, aldri hvit */
+  --color-kritt: #fffcf6;   /* løftet kortflate */
+  --color-sand: #f2ead9;    /* tonet seksjon/vask */
+  --color-strek: #e3d9c6;   /* varm hårlinje */
+  --color-blekk: #1c2b3a;   /* dyp mettet blekk, aldri gråsvart */
+  --color-dempet: #51606f;  /* dempet tekst */
+  --color-signal: #b5470c;  /* DEN ene aksenten: refleks-oransje */
+  --color-varsel: #9b1c15;  /* tap/feil — semantisk, ikke dekor */
+  --color-paper: var(--color-papir);
+  --color-wash: var(--color-sand);
+  --color-ink: var(--color-blekk);
+  --color-muted: var(--color-dempet);
+  --color-line: var(--color-strek);
+  --color-brand: var(--color-blekk);
+  --color-brand-ink: var(--color-signal);
+  --color-brand-wash: var(--color-sand);
+  --color-deep: var(--color-blekk);
+  --color-alert: var(--color-varsel);
+  --color-warn: var(--color-signal);
+  --radius-card: 6px;
+  --radius-md: 4px;
+}
+
+/* Display: ett karakterfullt ansikt på NORMAL vekt, lh ~1.06, svak negativ
+   sporing. Element-regler taper mot utility-klasser — vektklassene er derfor
+   fjernet fra overskriftene i templatene, ikke overstyrt her. */
+h1, h2, h3, .sign-q, .logo {
+  font-family: var(--font-display);
+  font-weight: 430;
+  letter-spacing: -0.005em;
+}
+h1 { line-height: 1.06; }
+
+/* Etikett/kicker: sporede versaler (.135em), aldri en tredje skrift. */
+.kicker {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.135em;
 }
 
 html {
@@ -61,10 +89,10 @@ body {
     @apply mx-auto w-full max-w-3xl px-6;
   }
   .section-label {
-    @apply mb-4 text-sm text-muted;
+    @apply mb-4 text-xs font-semibold uppercase tracking-[0.135em] text-muted;
   }
   .section-header h2 {
-    @apply text-3xl font-extrabold tracking-tight text-ink sm:text-[2.1rem];
+    @apply text-3xl leading-[1.06] text-ink sm:text-[2.1rem];
   }
   .section-header p {
     @apply mt-3 max-w-2xl text-lg text-muted;
@@ -83,7 +111,7 @@ body {
 
   /* ── Hero ───────────────────────────────────────────────────────────── */
   .hero-badge {
-    @apply text-base text-muted;
+    @apply text-xs font-semibold uppercase tracking-[0.135em] text-brand-ink;
   }
   .hero-sub {
     @apply mt-5 max-w-[34ch] text-xl leading-relaxed text-muted;
@@ -124,22 +152,22 @@ body {
     @apply px-7 pb-6 pt-7 sm:px-9 sm:pb-7 sm:pt-8;
   }
   .sign-q {
-    @apply text-[21px] font-extrabold leading-tight sm:text-[25px];
+    @apply text-[21px] leading-[1.15] sm:text-[25px];
   }
   .sign-row {
     @apply mt-4 grid grid-cols-[84px_1fr_auto] items-baseline gap-3.5 border-t border-paper pb-2.5 pt-4 sm:grid-cols-[110px_1fr_auto];
   }
   .sign-e {
-    @apply text-[19px] font-bold;
+    @apply text-[19px] font-semibold;
   }
   .sign-n {
-    @apply text-right text-[28px] font-extrabold;
+    @apply text-right text-[28px] font-semibold;
   }
   .sign-d {
     @apply flex min-w-0 flex-wrap gap-x-3 text-[15px] leading-normal;
   }
   .sign-d .us {
-    @apply rounded-[3px] bg-paper px-1.5 font-bold text-brand;
+    @apply rounded-[3px] bg-paper px-1.5 font-semibold text-brand;
   }
   .tag {
     @apply mt-5 inline-block rounded border border-paper px-2.5 py-1 text-[13px] text-paper;
@@ -148,7 +176,7 @@ body {
     @apply mb-20 rounded-card border border-line bg-paper px-4 py-6 sm:px-9 sm:py-8;
   }
   .board h2 {
-    @apply text-2xl font-extrabold tracking-tight;
+    @apply text-2xl;
   }
   .board table {
     @apply mt-3.5 w-full border-collapse text-base;
@@ -157,10 +185,10 @@ body {
     @apply border-t border-line px-1 py-2 text-left sm:px-2 sm:py-2.5;
   }
   .board th {
-    @apply text-sm font-bold text-muted;
+    @apply text-sm font-semibold text-muted;
   }
   .board .c {
-    @apply w-20 text-right font-extrabold;
+    @apply w-20 text-right font-semibold;
   }
   .board .z {
     @apply text-alert;
@@ -223,7 +251,7 @@ body {
     @apply rounded-card border border-line p-5;
   }
   .case-card .score {
-    @apply text-3xl font-bold tracking-tight;
+    @apply text-3xl font-semibold tracking-tight;
   }
   .case-card .score.bad {
     @apply text-alert;
@@ -284,7 +312,7 @@ body {
   }
   /* ── Dark AEO section ───────────────────────────────────────────────── */
   .aeo-stat .num {
-    @apply text-3xl font-bold tracking-tight text-paper;
+    @apply text-3xl font-semibold tracking-tight text-paper;
   }
   .aeo-stat .label {
     @apply mt-1 text-sm text-paper;
@@ -315,7 +343,7 @@ body {
     @apply block rounded-card border border-line p-6 no-underline transition-colors hover:border-ink;
   }
   .blog-tag {
-    @apply text-xs font-semibold  text-brand-ink;
+    @apply text-xs font-semibold uppercase tracking-[0.135em] text-brand-ink;
   }
   .blog-card h3 {
     @apply mt-3 text-xl font-semibold tracking-tight text-ink;
@@ -338,10 +366,10 @@ body {
     @apply border-2 border-brand ;
   }
   .service-name {
-    @apply text-lg font-bold tracking-tight text-ink;
+    @apply text-lg font-semibold tracking-tight text-ink;
   }
   .service-price {
-    @apply mt-2 text-3xl font-bold tracking-tight text-ink;
+    @apply mt-2 text-3xl font-semibold tracking-tight text-ink;
   }
   .service-price-note {
     @apply mt-1 text-sm text-muted;
@@ -516,10 +544,10 @@ body {
     @apply mt-8 border-b border-line pb-8;
   }
   .article-tag {
-    @apply text-xs font-semibold  text-brand-ink;
+    @apply text-xs font-semibold uppercase tracking-[0.135em] text-brand-ink;
   }
   .article-title {
-    @apply mt-3 text-4xl font-extrabold leading-[1.1] text-ink sm:text-[2.85rem];
+    @apply mt-3 text-4xl leading-[1.06] text-ink sm:text-[2.85rem];
   }
   .article-lead {
     @apply mt-5 text-xl leading-relaxed text-muted;
@@ -551,7 +579,7 @@ body {
   .article-surface :where(pre) { @apply overflow-x-auto bg-paper p-4 text-sm; }
   .article-surface :where(img) { @apply my-6 max-w-full; }
   .article-surface h2 {
-    @apply mt-14 text-[1.75rem] font-bold tracking-tight;
+    @apply mt-14 text-[1.75rem];
   }
   .article-surface h3 {
     @apply mt-10 text-xl font-semibold tracking-tight;
@@ -605,7 +633,7 @@ body {
     @apply my-8 rounded-card border border-line bg-paper px-6 py-5;
   }
   .article-surface .toc-title {
-    @apply m-0 text-xs font-semibold  text-muted;
+    @apply m-0 text-xs font-semibold uppercase tracking-[0.135em] text-muted;
   }
   .article-surface .toc ol,
   .article-surface .toc ul {
@@ -632,7 +660,7 @@ body {
   .article-surface .cta-block h2,
   .article-surface .cta-block h3,
   .article-surface .cta-title {
-    @apply mt-0 text-xl font-bold tracking-tight text-ink;
+    @apply mt-0 text-xl tracking-tight text-ink;
   }
   .article-surface .cta-desc {
     @apply mt-2 text-base text-muted;
@@ -651,7 +679,7 @@ body {
     @apply mt-16 border-t border-line pt-8;
   }
   .article-surface .related-posts h3 {
-    @apply mt-0 text-xs font-semibold  text-muted;
+    @apply mt-0 font-sans text-xs font-semibold uppercase tracking-[0.135em] text-muted;
   }
   .article-surface .related-grid {
     @apply mt-5 grid gap-4 sm:grid-cols-3;
@@ -660,7 +688,7 @@ body {
     @apply block rounded-card border border-line p-5 no-underline transition-colors hover:border-ink;
   }
   .article-surface .related-card-tag {
-    @apply text-xs font-semibold  text-brand-ink;
+    @apply text-xs font-semibold uppercase tracking-[0.135em] text-brand-ink;
   }
   .article-surface .related-card-title {
     @apply mt-2 text-base font-semibold leading-snug text-ink;
@@ -733,10 +761,10 @@ body {
     @apply mt-10 rounded-card border border-line border-l-[3px] border-l-brand bg-paper px-7 py-6;
   }
   .audit-promo__label {
-    @apply text-xs font-semibold  text-muted;
+    @apply text-xs font-semibold uppercase tracking-[0.135em] text-muted;
   }
   .audit-promo__headline {
-    @apply mt-2 text-xl font-bold tracking-tight text-ink;
+    @apply mt-2 text-xl font-semibold tracking-tight text-ink;
   }
   .audit-promo__sub {
     @apply mt-2 max-w-2xl text-base text-muted;

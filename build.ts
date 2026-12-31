@@ -1910,13 +1910,13 @@ const OG_SOK_FRAG_PNG_B64 = Buffer.from(sokFragOgPngBytes).toString("base64");
 const ogPngBytes = await Bun.file("/workspace/synlig-site/og.png").arrayBuffer();
 const OG_PNG_B64 = Buffer.from(ogPngBytes).toString("base64");
 
-// Self-hosted Overpass (Vegvisning, 2026-10-28; replaced DM Sans) — the
-// typeface of road-sign lettering. Weights 400 body, 700 UI, 800 headings.
-// Immutable 1-year cache: a weight swap gets a new filename.
-const FONT_FILES = ["overpass-400", "overpass-700", "overpass-800"] as const;
+// Self-hosted faces (Signal, 2026-12-31; replaced Overpass): Fraunces variable
+// display 400–600, Instrument Sans variable text 400–700.
+// Immutable 1-year cache: a face swap gets a new filename.
+const FONT_FILES = ["fraunces/fraunces-var", "instrument-sans/instrument-sans-var"] as const;
 const FONTS_B64: Record<string, string> = {};
 for (const name of FONT_FILES) {
-  const p = `/workspace/synlig-site/public/fonts/overpass/${name}.woff2`;
+  const p = `/workspace/synlig-site/public/fonts/${name}.woff2`;
   const bytes = await Bun.file(p).arrayBuffer();
   if (bytes.byteLength < 10_000) {
     console.error(`\n[BUILD FAIL] font ${p} is ${bytes.byteLength} bytes — truncated or missing.`);
@@ -2643,10 +2643,10 @@ export default {
     // rasters by URL for far longer, so a same-path swap leaves the dead headline
     // in every future share preview. Bump the date suffix whenever the image
     // content changes. /og.png stays served for links already in the wild.
-    // Self-hosted Overpass. global.css declares @font-face against these exact
+    // Self-hosted faces. global.css declares @font-face against these exact
     // paths; a 404 degrades silently to a fallback, so deploy.ts gates them live.
-    if (pathname.startsWith("/fonts/overpass/")) {
-      const key = pathname.slice("/fonts/overpass/".length).replace(/\\.woff2$/, "");
+    if (pathname.startsWith("/fonts/")) {
+      const key = pathname.slice("/fonts/".length).replace(/\\.woff2$/, "");
       const b64 = FONTS_B64[key];
       if (b64) {
         const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0));

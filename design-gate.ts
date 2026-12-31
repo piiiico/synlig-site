@@ -16,7 +16,16 @@ export const CORE_PAGES = [
   "/blogg/aeo-byra-norge", "/tjenester/", "/tjenester/aeo",
   "/tjenester/aeo-for-saas-bedrifter", "/tjenester/digital-markedsforing-stavanger", "/audit",
 ];
-export const LIMITS = { colors: 12, logos: 1, fonts: 2 };
+export const LIMITS = { colors: 12, logos: 1, fonts: 3 };
+
+/** Brand «Signal» (2026-12-31, rebrand runde 2). Bidirectional: the shipped
+ *  pages must carry the NEW faces, and the OLD identity (Overpass, vegvesen
+ *  blue #00508f, sticker yellow #f6b400) must red the gate wherever it survives. */
+export const BRAND = {
+  requiredFonts: ["fraunces", "instrument sans"],
+  forbiddenFonts: ["overpass"],
+  forbiddenColors: ["#00508f", "#f6b400"],
+};
 
 const expand = (h: string) => {
   h = h.toLowerCase();
@@ -75,6 +84,9 @@ export function measure(pages: Record<string, string>) {
     c.size > LIMITS.colors && `colors ${c.size} > ${LIMITS.colors}`,
     l.size !== LIMITS.logos && `logo variants ${l.size} ≠ ${LIMITS.logos}`,
     f.size > LIMITS.fonts && `font stacks ${f.size} > ${LIMITS.fonts}`,
+    ...BRAND.requiredFonts.map((x) => !f.has(x) && `brand font missing: ${x}`),
+    ...BRAND.forbiddenFonts.map((x) => f.has(x) && `dead brand font present: ${x}`),
+    ...BRAND.forbiddenColors.map((x) => c.has(x) && `dead brand colour present: ${x}`),
   ].filter(Boolean) as string[];
   return { colors: [...c].sort(), fonts: [...f], logos: Object.fromEntries(l), breaches };
 }
