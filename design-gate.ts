@@ -8,6 +8,10 @@
  *
  * Usage: bun design-gate.ts            → fetch CORE_PAGES live (the oracle)
  *        bun design-gate.ts --base URL → same paths on another origin
+ *        bun design-gate.ts --worker /path/dist/worker.js → measure the built
+ *          bundle PRE-upload via its own fetch() (wired into synlig-worker/deploy.ts;
+ *          the gate only fired when run by hand → tjenester/aeo-for-saas shipped
+ *          SF Mono for weeks, found 12-31).
  * Exit 1 on a breach, 2 when fewer pages parsed than requested (no verdict).
  */
 
@@ -94,9 +98,17 @@ export function measure(pages: Record<string, string>) {
 if (import.meta.main) {
   const i = process.argv.indexOf("--base");
   const base = i > 0 ? process.argv[i + 1] : "https://synligdigital.no";
+  const wi = process.argv.indexOf("--worker");
+  let doFetch = (url: string) =>
+    fetch(url, { headers: { "User-Agent": "Pico-design-gate/1.0 (AI agent; synligdigital.no)" } });
+  if (wi > 0) {
+    const w = (await import(process.argv[wi + 1])).default;
+    const ctx = { waitUntil() {}, passThroughOnException() {} };
+    doFetch = (url: string) => w.fetch(new Request(url), {}, ctx);
+  }
   const pages: Record<string, string> = {};
   for (const p of CORE_PAGES) {
-    const r = await fetch(base + p, { headers: { "User-Agent": "Pico-design-gate/1.0 (AI agent; synligdigital.no)" } });
+    const r = await doFetch(base + p);
     const t = await r.text();
     if (!r.ok || !/<html/i.test(t)) { console.error(`UNPARSED ${p}: HTTP ${r.status}`); continue; }
     // Linked stylesheets paint too — a page that moved its colours to /_astro/*.css
@@ -105,7 +117,7 @@ if (import.meta.main) {
     for (const m of t.matchAll(/<link\b[^>]*rel=["']stylesheet["'][^>]*>/gi)) {
       const href = m[0].match(/href=["']([^"']+)/)?.[1];
       if (!href) continue;
-      const cr = await fetch(new URL(href, base + p));
+      const cr = await doFetch(new URL(href, base + p).href);
       if (cr.ok) css += "\n<style>" + (await cr.text()) + "</style>"; else { ok = false; console.error(`UNPARSED css ${href} on ${p}: ${cr.status}`); }
     }
     if (ok) pages[p] = t + css;
